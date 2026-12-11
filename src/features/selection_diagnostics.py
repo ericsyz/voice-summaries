@@ -2,8 +2,8 @@
 import numpy as np
 import pandas as pd
 
-from selection_tables import OUT, eval_rows
-from voicelib import EXPECTED, families, family_scores, feature_columns, load_features, z_scores
+from src.features.selection_tables import OUT, eval_rows
+from src.voicelib import EXPECTED, families, family_scores, feature_columns, load_features, z_scores
 
 RATE_FEATURES = ["loudnessPeaksPerSec", "VoicedSegmentsPerSec", "MeanVoicedSegmentLengthSec",
                  "StddevVoicedSegmentLengthSec", "MeanUnvoicedSegmentLength", "StddevUnvoicedSegmentLength"]

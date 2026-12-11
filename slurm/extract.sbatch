@@ -16,8 +16,8 @@ TMP=${TMP:-$PWD/tmp_audio}
 mkdir -p "$TMP"
 SPEAKERS="$*"
 if [ -z "$SPEAKERS" ]; then
-    SPEAKERS="p001 $(cat midterm_speakers.txt) $(awk -F, '$3 == "test" {print $1}' splits.csv)"
+    SPEAKERS="p001 $(cat metadata/midterm_speakers.txt) $(awk -F, '$3 == "test" {print $1}' metadata/splits.csv)"
 fi
-$PY -I extract_features.py "$TMP" features $SPEAKERS
+$PY -I src/data/extract_features.py "$TMP" features $SPEAKERS
 rmdir "$TMP" 2>/dev/null || true
 echo finished

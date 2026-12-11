@@ -12,19 +12,19 @@
 #SBATCH -o slurm/logs/test_%j.out
 set -e
 PY=${PY:-/insomnia001/depts/edu/users/esz2113/envs/voice-summaries/bin/python}
-$PY b1_rules.py test b1
-$PY b1_rules.py test b1_rules
+$PY -m src.systems.b1_rules test b1
+$PY -m src.systems.b1_rules test b1_rules
 for system in main main_rules b2; do
-    $PY llm_systems.py $system test
+    $PY -m src.systems.llm_systems $system test
 done
 for system in b1 b1_rules main main_rules b2; do
-    $PY faithfulness.py ${system}_test
-    $PY summary_diversity.py ${system}_test
+    $PY -m src.evaluation.faithfulness ${system}_test
+    $PY -m src.evaluation.summary_diversity ${system}_test
 done
-$PY label_noise.py --runs 3 b1_test main_test b1_rules_test main_rules_test b2_test
-$PY label_recovery.py b1_test main_test b1_rules_test main_rules_test b2_test
-$PY paired_runs.py test main_test b1_test main_rules_test b1_rules_test main_rules_test main_test main_rules_test b1_test b1_rules_test b1_test
-$PY paired_runs.py test_b2 main_test b2_test main_rules_test b2_test b1_test b2_test
-$PY label_ceiling.py test
-$PY compare_systems.py test b1_test main_test b1_rules_test main_rules_test
+$PY -m src.labels.label_noise --runs 3 b1_test main_test b1_rules_test main_rules_test b2_test
+$PY -m src.labels.label_recovery b1_test main_test b1_rules_test main_rules_test b2_test
+$PY -m src.evaluation.paired_runs test main_test b1_test main_rules_test b1_rules_test main_rules_test main_test main_rules_test b1_test b1_rules_test b1_test
+$PY -m src.evaluation.paired_runs test_b2 main_test b2_test main_rules_test b2_test b1_test b2_test
+$PY -m src.labels.label_ceiling test
+$PY -m src.evaluation.compare_systems test b1_test main_test b1_rules_test main_rules_test
 echo finished

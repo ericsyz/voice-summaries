@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # repo root; this file is src/voicelib.py
 META = ["speaker", "clip", "tier", "label", "text_id"]
 
 
@@ -104,7 +104,7 @@ def load_features(include_test=False):
     """Load extracted clips for train and dev speakers. Test speakers are read only with
     include_test=True, which only the final test runs pass (split "test" or a system name
     ending in "_test"). Norms (within-speaker SD) always come from train speakers."""
-    splits = pd.read_csv(ROOT / "splits.csv")
+    splits = pd.read_csv(ROOT / "metadata" / "splits.csv")
     splits["split"] = splits.split.str.strip()
     allowed = splits[splits.split.isin(["train", "dev"] + (["test"] if include_test else []))]
     frames = []

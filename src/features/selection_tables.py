@@ -6,7 +6,7 @@ Table 2 checks how often salience selection surfaces the expected family.
 import numpy as np
 import pandas as pd
 
-from voicelib import EXPECTED, PROBE, ROOT, families, family_scores, feature_columns, load_features, z_scores
+from src.voicelib import EXPECTED, PROBE, ROOT, families, family_scores, feature_columns, load_features, z_scores
 
 OUT = ROOT / "results"
 BOOTSTRAPS = 2000

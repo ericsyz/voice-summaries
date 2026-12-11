@@ -42,7 +42,7 @@ committed caches makes no API calls and rewrites the same tables.
 
 | Step | Script | What it does |
 |---|---|---|
-| 0 | `make_splits.py` | Speaker split 75 train / 10 dev / 22 test by gender (`splits.csv`, already committed) |
+| 0 | `src/data/make_splits.py` | Speaker split 75 train / 10 dev / 22 test by gender (`metadata/splits.csv`, already committed) |
 | 1 | `slurm/extract.sbatch` | Download each speaker, extract features with openSMILE, delete the audio (`features/`, already committed) |
 | 2 | `slurm/no_llm.sbatch` | Tables 1-2, B1 on dev, checker tests, voicing check, logistic-regression upper bound |
 | 3 | `slurm/train.sbatch` | Main, B1 and rule versions on train speakers (used to develop prompts and rules) |
@@ -52,26 +52,39 @@ committed caches makes no API calls and rewrites the same tables.
 The 22 test speakers are only loaded when a script is asked for split `test` or a system ending in `_test`
 (`voicelib.load_features(include_test=True)`).
 
-## Code
+## Layout
 
-| File | Purpose |
-|---|---|
-| `voicelib.py` | 11 feature families and their anchor features, data loading, speaker-relative z-scores |
-| `extract_features.py` | Download, extract eGeMAPSv02 functionals, delete audio |
-| `selection_tables.py`, `selection_diagnostics.py` | Tables 1-2: does the expected family stand out for each style? |
-| `direction_rule_check.py`, `band_stats.py` | Evidence for the anchor direction rule; how often z falls in each size band |
-| `b1_template.py` | Baseline B1 |
-| `voicing_check.py` | Low-voicing detector and the rule constants |
-| `b1_rules.py` | B1 with rules, on any split |
-| `llm_systems.py` | Prompts and API calls for B2, B2z and all Main variants |
-| `faithfulness.py`, `test_faithfulness.py` | Rule-based claim parser and scorer, and its tests |
-| `graded_faithfulness.py` | How wrong the wrong claims are (size words vs z) |
-| `summary_diversity.py` | Distinct summaries per label, overlap between labels |
-| `label_recovery.py` | Guesser: style or emotion from the summary alone |
-| `label_noise.py` | Repeated guesser runs, and the numbers-only guesser (`anchors11`) |
-| `label_ceiling.py` | Logistic regression on the same numbers, as an upper bound |
-| `paired_runs.py`, `compare_systems.py` | Paired differences with speaker bootstrap CIs; side-by-side tables |
-| `emotion_groups.py`, `error_analysis.py`, `egemaps_example.py` | Grouped emotion scoring, error tables, one worked example |
+```
+src/
+  voicelib.py        11 feature families and their anchor features, data loading, speaker-relative z-scores
+  data/              make_splits (speaker split), extract_features (download, extract eGeMAPSv02, delete audio)
+  features/          analyses of the features themselves, no LLM
+    selection_tables, selection_diagnostics   Tables 1-2: does the expected family stand out for each style?
+    direction_rule_check, band_stats          evidence for the anchor direction rule; size bands
+    voicing_check                             low-voicing detector and the rule constants
+    egemaps_example                           one worked example
+  systems/           summary writers
+    b1_template, b1_rules                     B1, with and without rules
+    llm_systems                               prompts and API calls for B2, B2z and all Main variants
+  evaluation/        scoring the summaries
+    faithfulness, test_faithfulness           rule-based claim parser and scorer, and its tests
+    graded_faithfulness, error_analysis       how wrong the wrong claims are; error tables
+    summary_diversity                         distinct summaries per label, overlap between labels
+    compare_systems, paired_runs              side-by-side tables; paired differences with speaker bootstrap CIs
+  labels/            label recovery
+    label_recovery                            guesser: style or emotion from the summary alone
+    label_noise                               repeated guesser runs, and the numbers-only guesser (anchors11)
+    label_ceiling                             logistic regression on the same numbers, as an upper bound
+    emotion_groups                            emotion recovery scored by arousal/valence groups
+slurm/               the pipeline, one script per step
+metadata/            EARS transcripts and speaker statistics, our split (splits.csv), extracted speaker list
+features/            extracted features, one CSV per speaker
+results/             all outputs; results/raw/ holds every cached API reply
+docs/                results guide (all numbers) and label recovery tables
+```
+
+Run any script from the repo root as a module, e.g. `python -m src.evaluation.faithfulness main` or
+`python -m src.systems.llm_systems main dev`. The usage line at the top of each file gives its arguments.
 
 ## Results
 

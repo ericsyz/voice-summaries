@@ -1,8 +1,8 @@
 """LLM systems B2 and Main. Usage:
-    python llm_systems.py b2 dev            all 830 dev clips (600 style + 230 emotion)
-    python llm_systems.py main train 50     a pilot on 50 train clips, for prompt checks
-    python llm_systems.py main5 dev         ablation: Main shown the top 5 families (main11: all 11)
-    python llm_systems.py main_rules dev    Main shown all 11 families plus the two rules below
+    python -m src.systems.llm_systems b2 dev            all 830 dev clips (600 style + 230 emotion)
+    python -m src.systems.llm_systems main train 50     a pilot on 50 train clips, for prompt checks
+    python -m src.systems.llm_systems main5 dev         ablation: Main shown the top 5 families (main11: all 11)
+    python -m src.systems.llm_systems main_rules dev    Main shown all 11 families plus the two rules below
 
 B2   all 88 raw feature names and values, no reference.
 B2z  ablation: B2 with each of the 88 values given as z against the speaker's regular voice (same
@@ -35,10 +35,10 @@ import sys
 import pandas as pd
 from openai import OpenAI
 
-from b1_template import eval_clips
-from selection_tables import OUT
-from voicing_check import TIMING, TIMING2, TIMING2_SD, TIMING3_SD, UNRELIABLE, low_voicing
-from voicelib import EXPECTED, PHRASES, anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.systems.b1_template import eval_clips
+from src.features.selection_tables import OUT
+from src.features.voicing_check import TIMING, TIMING2, TIMING2_SD, TIMING3_SD, UNRELIABLE, low_voicing
+from src.voicelib import EXPECTED, PHRASES, anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 MODEL = "gpt-5.4-mini-2026-03-17"
 K = 3  # most claims a summary may make, for every system

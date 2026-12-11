@@ -1,6 +1,6 @@
 """Create a fixed 70/10/20 speaker-disjoint split of EARS, stratified by gender.
 
-Usage: python make_splits.py <speaker_statistics.json> <output.csv>
+Usage: python -m src.data.make_splits <speaker_statistics.json> <output.csv>
 """
 import csv
 import json

@@ -3,7 +3,8 @@
 Running notes kept during the project, in date order. Sections 1-11 were written for the midterm,
 section 12 has the final dev/train experiments, and section 13 the test results. Job scripts named
 here (`slurm/run_*.sbatch`, `slurm/after_*.sbatch`) were later merged into `slurm/no_llm.sbatch`,
-`train.sbatch`, `dev.sbatch` and `test.sbatch`, and API caches moved to `results/raw/`.
+`train.sbatch`, `dev.sbatch` and `test.sbatch`, and API caches moved to `results/raw/`. Python scripts were later moved into `src/` subfolders
+(run as `python -m src.<folder>.<script>`, see README).
 
 Notes and numbers for writing the midterm. Not report text. All results are on the 10 dev
 speakers. Test speakers were never read. Full label recovery tables, with confusion matrices, are in

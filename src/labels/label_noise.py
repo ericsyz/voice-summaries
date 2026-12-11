@@ -1,6 +1,6 @@
 """Guesser noise and the numbers-only guesser. Usage:
-    python label_noise.py b1 b2 b2z main11 main b1_rules main_rules anchors11
-    python label_noise.py --runs 3 b1_test main_test b1_rules_test main_rules_test   (test: 3 runs)
+    python -m src.labels.label_noise b1 b2 b2z main11 main b1_rules main_rules anchors11
+    python -m src.labels.label_noise --runs 3 b1_test main_test b1_rules_test main_rules_test   (test: 3 runs)
 
 The label recovery guesser (label_recovery.py) samples at the model's default settings, so the same
 summary can get different guesses. This asks the guesser REPEATS times per clip with the summaries
@@ -25,11 +25,11 @@ import numpy as np
 import pandas as pd
 from openai import OpenAI
 
-from b1_template import eval_clips
-from label_recovery import SPELLING, STYLES, label_prompt
-from llm_systems import MODEL, pick_clips
-from selection_tables import OUT, speaker_ci
-from voicelib import PHRASES, anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.systems.b1_template import eval_clips
+from src.labels.label_recovery import SPELLING, STYLES, label_prompt
+from src.systems.llm_systems import MODEL, pick_clips
+from src.features.selection_tables import OUT, speaker_ci
+from src.voicelib import PHRASES, anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 REPEATS = 5
 WORKERS = 8

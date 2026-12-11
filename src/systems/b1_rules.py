@@ -1,4 +1,4 @@
-"""B1 with or without rules. Usage: python b1_rules.py <dev|train|test> [b1 | b1_rules | b1_rules2 | b1_rules3]
+"""B1 with or without rules. Usage: python -m src.systems.b1_rules <dev|train|test> [b1 | b1_rules | b1_rules2 | b1_rules3]
 (default b1_rules).
 
 b1         plain B1 (b1_template.summarize), so B1 can also be run on train clips.
@@ -15,11 +15,11 @@ Writes results/summaries_<system>.csv (dev) or results/summaries_<system>_train.
 """
 import sys
 
-from b1_template import K, sentence, summarize
-from llm_systems import pick_clips
-from selection_tables import OUT
-from voicing_check import TIMING, TIMING2, TIMING2_SD, TIMING3_SD, UNRELIABLE, low_voicing
-from voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.systems.b1_template import K, sentence, summarize
+from src.systems.llm_systems import pick_clips
+from src.features.selection_tables import OUT
+from src.features.voicing_check import TIMING, TIMING2, TIMING2_SD, TIMING3_SD, UNRELIABLE, low_voicing
+from src.voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 
 def finish(claims):

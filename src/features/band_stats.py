@@ -2,14 +2,14 @@
 
 Bands: |z| <= 1 no change, 1-2 slight, 2-4 clear, 4 and up much.
 Writes results/band_stats.csv and results/b1_claim_ranks.csv. No API calls.
-Usage: python band_stats.py
+Usage: python -m src.features.band_stats
 """
 import numpy as np
 import pandas as pd
 
-from b1_template import eval_clips
-from selection_tables import OUT
-from voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.systems.b1_template import eval_clips
+from src.features.selection_tables import OUT
+from src.voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 K = 3
 BANDS = ["no change (|z| <= 1)", "slight (1-2)", "clear (2-4)", "much (4+)"]

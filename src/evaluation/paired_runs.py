@@ -1,5 +1,5 @@
 """Paired differences in label recovery using every guesser run (results/label_noise_clips.csv).
-Usage: python paired_runs.py <tag> a b [a b ...]     e.g. python paired_runs.py test main_rules_test b1_test
+Usage: python -m src.evaluation.paired_runs <tag> a b [a b ...]     e.g. python -m src.evaluation.paired_runs test main_rules_test b1_test
 
 For each pair (a, b) and tier, the per-clip share of correct guesses (mean over runs) of b is
 subtracted from a's on the same clips, averaged per speaker, and bootstrapped over speakers.
@@ -9,7 +9,7 @@ import sys
 
 import pandas as pd
 
-from selection_tables import OUT, speaker_ci
+from src.features.selection_tables import OUT, speaker_ci
 
 
 def main(tag, pairs):

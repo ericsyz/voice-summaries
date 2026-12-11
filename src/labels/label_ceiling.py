@@ -5,16 +5,16 @@ on the 600 dev style clips. A rough ceiling for label recovery: if a classifier 
 numbers directly cannot separate two styles, a 3-claim summary will not either.
 Inputs: the 11 anchor z values (what summaries are built from) or all 88 z values.
 Writes results/label_ceiling.csv and results/label_ceiling_confusion_<input>.csv. No API calls.
-Usage: python label_ceiling.py          (dev)
-       python label_ceiling.py test     (final: same model, scored on the 22 test speakers)
+Usage: python -m src.labels.label_ceiling          (dev)
+       python -m src.labels.label_ceiling test     (final: same model, scored on the 22 test speakers)
 """
 import sys
 
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 
-from selection_tables import OUT, eval_rows
-from voicelib import EXPECTED, anchor_z, feature_columns, load_features, z_scores
+from src.features.selection_tables import OUT, eval_rows
+from src.voicelib import EXPECTED, anchor_z, feature_columns, load_features, z_scores
 
 
 def main(split="dev"):

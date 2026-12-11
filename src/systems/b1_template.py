@@ -7,8 +7,8 @@ Writes results/summaries_b1.csv, which faithfulness.py scores.
 """
 import pandas as pd
 
-from selection_tables import OUT, eval_rows
-from voicelib import PHRASES, SIZE_WORDS, anchor_z, families, family_scores, feature_columns, load_features, size_band, z_scores
+from src.features.selection_tables import OUT, eval_rows
+from src.voicelib import PHRASES, SIZE_WORDS, anchor_z, families, family_scores, feature_columns, load_features, size_band, z_scores
 
 K = 3
 

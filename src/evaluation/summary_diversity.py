@@ -1,4 +1,4 @@
-"""How varied are a system's summaries? Usage: python summary_diversity.py b1
+"""How varied are a system's summaries? Usage: python -m src.evaluation.summary_diversity b1
 
 Two ways to call summaries the same:
   text     identical wording
@@ -16,8 +16,8 @@ import sys
 
 import pandas as pd
 
-from faithfulness import parse_summary
-from selection_tables import OUT
+from src.evaluation.faithfulness import parse_summary
+from src.features.selection_tables import OUT
 
 
 def content_key(summary):
