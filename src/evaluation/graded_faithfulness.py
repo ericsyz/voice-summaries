@@ -1,4 +1,4 @@
-"""Graded faithfulness: how wrong is a wrong claim? Usage: python graded_faithfulness.py b1 b2 main
+"""Graded faithfulness: how wrong is a wrong claim? Usage: python -m src.evaluation.graded_faithfulness b1 b2 main
 
 Reads results/claims_<system>.csv (written by faithfulness.py), so it needs no parsing or API calls.
 The strict score in faithfulness.py is all-or-nothing. This adds three scores per claim:
@@ -20,8 +20,8 @@ import sys
 import numpy as np
 import pandas as pd
 
-from selection_tables import OUT, speaker_ci
-from voicelib import size_band
+from src.features.selection_tables import OUT, speaker_ci
+from src.voicelib import size_band
 
 BINS = [0, 1, 2, 4, np.inf]
 BIN_NAMES = ["<1", "1-2", "2-4", ">=4"]

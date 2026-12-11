@@ -1,5 +1,5 @@
 """Label recovery: can a model name the style or emotion from the summary alone?
-Usage: python label_recovery.py b1 b2 main
+Usage: python -m src.labels.label_recovery b1 b2 main
 
 For each clip, a fresh call to the generator model sees only the summary and the list of
 possible labels for that clip's tier (6 styles, or 23 emotions), and picks one.
@@ -14,9 +14,9 @@ import sys
 import pandas as pd
 from openai import OpenAI
 
-from llm_systems import MODEL
-from selection_tables import OUT, speaker_ci
-from voicelib import EXPECTED, load_features
+from src.systems.llm_systems import MODEL
+from src.features.selection_tables import OUT, speaker_ci
+from src.voicelib import EXPECTED, load_features
 
 STYLES = sorted(EXPECTED)
 # EARS misspells two emotion labels. The model sees the correct spelling.

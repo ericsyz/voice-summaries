@@ -1,4 +1,4 @@
-"""Error analysis for the midterm. Usage: python error_analysis.py b1 b2 main
+"""Error analysis for the midterm. Usage: python -m src.evaluation.error_analysis b1 b2 main
 
 Reads results/claims_<system>.csv (from faithfulness.py) and writes:
   results/error_summary.csv     per system and tier: claims, error counts and rates. Exaggerated
@@ -13,7 +13,7 @@ import sys
 
 import pandas as pd
 
-from selection_tables import OUT
+from src.features.selection_tables import OUT
 
 SEED = 6975
 

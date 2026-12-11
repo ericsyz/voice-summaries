@@ -1,4 +1,4 @@
-"""Rule-based faithfulness checker. Usage: python faithfulness.py b1
+"""Rule-based faithfulness checker. Usage: python -m src.evaluation.faithfulness b1
 
 Reads results/summaries_<system>.csv (speaker, clip, tier, label, summary).
 Writes results/claims_<system>.csv (one row per claim) and results/faithfulness_<system>.csv.
@@ -17,8 +17,8 @@ import sys
 
 import pandas as pd
 
-from selection_tables import OUT, speaker_ci
-from voicelib import ANCHOR, PHRASES, SIZE_WORDS, anchor_z, families, family_scores, feature_columns, load_features, size_band, z_scores
+from src.features.selection_tables import OUT, speaker_ci
+from src.voicelib import ANCHOR, PHRASES, SIZE_WORDS, anchor_z, families, family_scores, feature_columns, load_features, size_band, z_scores
 
 K = 3
 

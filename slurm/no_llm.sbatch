@@ -12,14 +12,14 @@
 #SBATCH -o slurm/logs/no_llm_%j.out
 set -e
 PY=${PY:-/insomnia001/depts/edu/users/esz2113/envs/voice-summaries/bin/python}
-$PY selection_tables.py > /dev/null
-$PY selection_diagnostics.py > /dev/null
-$PY b1_template.py
-$PY faithfulness.py b1
-$PY summary_diversity.py b1
-$PY test_faithfulness.py
-$PY direction_rule_check.py
-$PY band_stats.py
-$PY voicing_check.py
-$PY label_ceiling.py
+$PY -m src.features.selection_tables > /dev/null
+$PY -m src.features.selection_diagnostics > /dev/null
+$PY -m src.systems.b1_template
+$PY -m src.evaluation.faithfulness b1
+$PY -m src.evaluation.summary_diversity b1
+$PY -m src.evaluation.test_faithfulness
+$PY -m src.features.direction_rule_check
+$PY -m src.features.band_stats
+$PY -m src.features.voicing_check
+$PY -m src.labels.label_ceiling
 echo finished

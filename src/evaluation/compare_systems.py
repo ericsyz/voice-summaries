@@ -1,8 +1,8 @@
-"""Compare systems on the same clips. Usage: python compare_systems.py <tag> <system> <system> ...
-  e.g. python compare_systems.py k b1 main main5 main11
-       python compare_systems.py rules b1 b1_rules main main11 main_rules
-       python compare_systems.py rules_train main_train b1_rules_train main_rules_train
-       python compare_systems.py rules2_train b1_train main_train b1_rules_train main_rules_train b1_rules2_train main_rules2_train
+"""Compare systems on the same clips. Usage: python -m src.evaluation.compare_systems <tag> <system> <system> ...
+  e.g. python -m src.evaluation.compare_systems k b1 main main5 main11
+       python -m src.evaluation.compare_systems rules b1 b1_rules main main11 main_rules
+       python -m src.evaluation.compare_systems rules_train main_train b1_rules_train main_rules_train
+       python -m src.evaluation.compare_systems rules2_train b1_train main_train b1_rules_train main_rules_train b1_rules2_train main_rules2_train
 
 Reads results/claims_<system>.csv and results/labels_<system>.csv. No API calls. Writes:
   compare_<tag>_systems.csv  per system: claims per clip, which families it picks (share of
@@ -26,9 +26,9 @@ import sys
 
 import pandas as pd
 
-from selection_tables import OUT, speaker_ci
-from voicing_check import TIMING, TIMING2, TIMING2_SD, UNRELIABLE, low_voicing
-from voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.features.selection_tables import OUT, speaker_ci
+from src.features.voicing_check import TIMING, TIMING2, TIMING2_SD, UNRELIABLE, low_voicing
+from src.voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 
 def clip_index(df, table):

@@ -7,8 +7,8 @@ and the B1, B2 and Main summaries for it.
 """
 import pandas as pd
 
-from selection_tables import OUT
-from voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.features.selection_tables import OUT
+from src.voicelib import anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 SPEAKER, TEXT = "p020", "rainbow_01"
 

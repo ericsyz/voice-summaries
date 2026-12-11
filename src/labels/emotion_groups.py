@@ -1,5 +1,5 @@
 """Grouped emotion label recovery: is the guess at least in the right emotion group?
-Usage: python emotion_groups.py b1 b2 main
+Usage: python -m src.labels.emotion_groups b1 b2 main
 
 Rescores the saved guesses in results/labels_<system>.csv (no API calls). The true and
 guessed emotions are both mapped to groups, and a clip counts as correct if the groups match.
@@ -21,7 +21,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from selection_tables import OUT, speaker_ci
+from src.features.selection_tables import OUT, speaker_ci
 
 # label: (valence, arousal) from NRC-VAD-Lexicon.txt
 VAD = {

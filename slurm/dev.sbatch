@@ -12,22 +12,22 @@
 #SBATCH -o slurm/logs/dev_%j.out
 set -e
 PY=${PY:-/insomnia001/depts/edu/users/esz2113/envs/voice-summaries/bin/python}
-$PY b1_rules.py dev b1_rules
+$PY -m src.systems.b1_rules dev b1_rules
 for system in b2 b2z main main5 main11 main_rules; do
-    $PY llm_systems.py $system dev
+    $PY -m src.systems.llm_systems $system dev
 done
 for system in b1_rules b2 b2z main main5 main11 main_rules; do
-    $PY faithfulness.py $system
-    $PY summary_diversity.py $system
+    $PY -m src.evaluation.faithfulness $system
+    $PY -m src.evaluation.summary_diversity $system
 done
-$PY label_recovery.py b1 b2 b2z main main5 main11 b1_rules main_rules
-$PY label_noise.py b1 b2 b2z main11 main b1_rules main_rules anchors11
-$PY emotion_groups.py b1 b2 main
-$PY error_analysis.py b1 b2 main
-$PY egemaps_example.py
-$PY graded_faithfulness.py b1 main main5 main11
-$PY graded_faithfulness.py b1 b2 b2z main main11 b1_rules main_rules
-$PY compare_systems.py k b1 main main5 main11
-$PY compare_systems.py rules b1 b1_rules main main11 main_rules
-$PY compare_systems.py ladder b2 b2z main11 main b1
+$PY -m src.labels.label_recovery b1 b2 b2z main main5 main11 b1_rules main_rules
+$PY -m src.labels.label_noise b1 b2 b2z main11 main b1_rules main_rules anchors11
+$PY -m src.labels.emotion_groups b1 b2 main
+$PY -m src.evaluation.error_analysis b1 b2 main
+$PY -m src.features.egemaps_example
+$PY -m src.evaluation.graded_faithfulness b1 main main5 main11
+$PY -m src.evaluation.graded_faithfulness b1 b2 b2z main main11 b1_rules main_rules
+$PY -m src.evaluation.compare_systems k b1 main main5 main11
+$PY -m src.evaluation.compare_systems rules b1 b1_rules main main11 main_rules
+$PY -m src.evaluation.compare_systems ladder b2 b2z main11 main b1
 echo finished

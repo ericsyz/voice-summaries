@@ -1,4 +1,4 @@
-"""Checks for the parser and scorer. Run: python test_faithfulness.py
+"""Checks for the parser and scorer. Run: python -m src.evaluation.test_faithfulness
 
 B1 scoring 100% only shows the parser reads B1's sentences, because both use the same
 anchors. The corrupted summaries below show that the checker can also catch errors.
@@ -6,10 +6,10 @@ anchors. The corrupted summaries below show that the checker can also catch erro
 import numpy as np
 import pandas as pd
 
-from b1_template import sentence, summarize
-from faithfulness import judge, parse_summary, score_clips
-from selection_tables import OUT
-from voicelib import ANCHOR, PHRASES, anchor_z, families, family_scores, feature_columns, load_features, z_scores
+from src.systems.b1_template import sentence, summarize
+from src.evaluation.faithfulness import judge, parse_summary, score_clips
+from src.features.selection_tables import OUT
+from src.voicelib import ANCHOR, PHRASES, anchor_z, families, family_scores, feature_columns, load_features, z_scores
 
 
 def parse_one(text):

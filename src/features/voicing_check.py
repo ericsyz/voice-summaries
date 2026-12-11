@@ -1,4 +1,4 @@
-"""Can a voiced-fraction check find clips whose pitch and pause values are broken? Usage: python voicing_check.py
+"""Can a voiced-fraction check find clips whose pitch and pause values are broken? Usage: python -m src.features.voicing_check
 
 eGeMAPS has no voiced-fraction feature, so it is estimated as
     voiced fraction = VoicedSegmentsPerSec * MeanVoicedSegmentLengthSec
@@ -19,8 +19,8 @@ Writes results/voicing_by_label.csv and results/voicing_check.csv. No API calls.
 """
 import pandas as pd
 
-from selection_tables import OUT
-from voicelib import anchor_z, load_features, z_scores
+from src.features.selection_tables import OUT
+from src.voicelib import anchor_z, load_features, z_scores
 
 THRESHOLD = 0.5
 # Rules used by b1_rules.py and llm_systems.py (main_rules):
