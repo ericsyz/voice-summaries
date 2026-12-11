@@ -1,0 +1,831 @@
+speaker,clip,tier,label,summary
+p020,rainbow_01_fast,style,fast,Pauses are somewhat shorter than usual. Loudness is somewhat higher than usual. Vowel resonance is clearly lower than usual.
+p020,rainbow_01_highpitch,style,highpitch,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p020,rainbow_01_loud,style,loud,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p020,rainbow_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Pitch range is clearly narrower than usual. Pauses are somewhat shorter than usual.
+p020,rainbow_01_slow,style,slow,Pitch range is somewhat narrower than usual. Pitch is somewhat lower than usual. Brightness is clearly lower than usual.
+p020,rainbow_01_whisper,style,whisper,Pauses are somewhat shorter than usual. Brightness is clearly lower than usual. Speaking rate is clearly faster than usual.
+p020,rainbow_02_fast,style,fast,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p020,rainbow_02_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_02_loud,style,loud,Loudness is clearly higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p020,rainbow_02_lowpitch,style,lowpitch,Loudness is somewhat higher than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual.
+p020,rainbow_02_slow,style,slow,Pitch is somewhat lower than usual. Speaking rate is somewhat faster than usual. Pauses are somewhat shorter than usual.
+p020,rainbow_02_whisper,style,whisper,Pauses are somewhat shorter than usual. Speaking rate is somewhat faster than usual. Pitch range is somewhat narrower than usual.
+p020,rainbow_03_fast,style,fast,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_03_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_03_loud,style,loud,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_03_lowpitch,style,lowpitch,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Brightness is somewhat higher than usual.
+p020,rainbow_03_slow,style,slow,Pitch movement is somewhat faster than usual. Voice clarity is somewhat lower than usual.
+p020,rainbow_03_whisper,style,whisper,Pauses are somewhat shorter than usual. Brightness is clearly lower than usual. Voice clarity is somewhat higher than usual.
+p020,rainbow_04_fast,style,fast,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p020,rainbow_04_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_04_loud,style,loud,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p020,rainbow_04_lowpitch,style,lowpitch,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p020,rainbow_04_slow,style,slow,Pitch is clearly lower than usual. Brightness is somewhat lower than usual. Voice clarity is somewhat lower than usual.
+p020,rainbow_04_whisper,style,whisper,Pitch movement is somewhat faster than usual. Brightness is much lower than usual. Vowel resonance is clearly higher than usual.
+p020,rainbow_05_fast,style,fast,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p020,rainbow_05_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_05_loud,style,loud,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_05_lowpitch,style,lowpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Brightness is clearly higher than usual.
+p020,rainbow_05_slow,style,slow,Pitch is somewhat lower than usual. Voice clarity is clearly lower than usual. Speaking rate is somewhat slower than usual.
+p020,rainbow_05_whisper,style,whisper,Speaking rate is somewhat faster than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat higher than usual.
+p020,rainbow_06_fast,style,fast,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_06_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_06_loud,style,loud,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_06_lowpitch,style,lowpitch,Loudness is clearly higher than usual. Vowel resonance is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p020,rainbow_06_slow,style,slow,Pitch is somewhat lower than usual. Voice clarity is somewhat lower than usual. Brightness is somewhat lower than usual.
+p020,rainbow_06_whisper,style,whisper,Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual. Brightness is somewhat lower than usual.
+p020,rainbow_07_fast,style,fast,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p020,rainbow_07_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_07_loud,style,loud,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_07_lowpitch,style,lowpitch,Pauses are somewhat shorter than usual. Pitch is somewhat lower than usual. Vowel resonance is somewhat lower than usual.
+p020,rainbow_07_slow,style,slow,Pitch is somewhat lower than usual. Brightness is somewhat lower than usual. Voice clarity is somewhat lower than usual.
+p020,rainbow_07_whisper,style,whisper,Pitch is somewhat lower than usual. Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual.
+p020,rainbow_08_fast,style,fast,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_08_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_08_loud,style,loud,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p020,rainbow_08_lowpitch,style,lowpitch,Loudness is clearly higher than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual.
+p020,rainbow_08_slow,style,slow,Pitch is somewhat lower than usual. Brightness is clearly lower than usual.
+p020,rainbow_08_whisper,style,whisper,Pauses are somewhat shorter than usual. Brightness is much lower than usual. Speaking rate is clearly faster than usual.
+p020,sentences_01_fast,style,fast,Loudness range is somewhat wider than usual. Brightness is somewhat higher than usual. Speaking rate is somewhat faster than usual.
+p020,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness range is much wider than usual. Loudness is much higher than usual.
+p020,sentences_01_loud,style,loud,Pitch is much higher than usual. Loudness range is much wider than usual. Loudness is much higher than usual.
+p020,sentences_01_lowpitch,style,lowpitch,Loudness range is clearly wider than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p020,sentences_01_slow,style,slow,Speaking rate is somewhat slower than usual. Voice clarity is somewhat lower than usual. Pitch range is somewhat wider than usual.
+p020,sentences_01_whisper,style,whisper,Brightness is somewhat lower than usual. Other features stay close to usual.
+p020,sentences_02_fast,style,fast,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is clearly higher than usual.
+p020,sentences_02_highpitch,style,highpitch,Pitch is much higher than usual. Loudness range is much wider than usual. Loudness is much higher than usual.
+p020,sentences_02_loud,style,loud,Loudness range is much wider than usual. Pitch is much higher than usual. Loudness is much higher than usual.
+p020,sentences_02_lowpitch,style,lowpitch,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Voice clarity is somewhat lower than usual.
+p020,sentences_02_slow,style,slow,Pitch is somewhat lower than usual. Speaking rate is somewhat slower than usual. Vowel resonance is somewhat higher than usual.
+p020,sentences_02_whisper,style,whisper,Loudness is somewhat lower than usual. Pitch is somewhat lower than usual. Brightness is clearly lower than usual.
+p033,rainbow_01_fast,style,fast,Pitch range is clearly narrower than usual. Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual.
+p033,rainbow_01_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is clearly wider than usual. Voice clarity is much higher than usual.
+p033,rainbow_01_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Pitch movement is somewhat faster than usual.
+p033,rainbow_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Pitch range is somewhat narrower than usual. Brightness is somewhat lower than usual.
+p033,rainbow_01_slow,style,slow,Speaking rate is clearly slower than usual. Voice clarity is somewhat higher than usual. Pauses are somewhat longer than usual.
+p033,rainbow_01_whisper,style,whisper,Pitch range is clearly narrower than usual. Loudness range is clearly narrower than usual. Brightness is clearly lower than usual.
+p033,rainbow_02_fast,style,fast,Pitch is somewhat lower than usual. Brightness is somewhat lower than usual. Speaking rate is clearly faster than usual.
+p033,rainbow_02_highpitch,style,highpitch,Pitch range is clearly wider than usual. Pitch is clearly higher than usual. Timbre change is somewhat faster than usual.
+p033,rainbow_02_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p033,rainbow_02_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Brightness is clearly lower than usual. Voice clarity is clearly lower than usual.
+p033,rainbow_02_slow,style,slow,Loudness is somewhat lower than usual. Pauses are somewhat longer than usual. Pitch is somewhat lower than usual.
+p033,rainbow_02_whisper,style,whisper,Vowel resonance is clearly higher than usual. Pitch range is somewhat wider than usual. Loudness range is somewhat narrower than usual.
+p033,rainbow_03_fast,style,fast,Loudness is clearly higher than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual.
+p033,rainbow_03_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p033,rainbow_03_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Vowel resonance is somewhat lower than usual.
+p033,rainbow_03_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Brightness is clearly lower than usual. Voice clarity is somewhat lower than usual.
+p033,rainbow_03_slow,style,slow,Pitch movement is somewhat faster than usual. Brightness is clearly lower than usual. Loudness is somewhat lower than usual.
+p033,rainbow_03_whisper,style,whisper,Pitch movement is somewhat faster than usual. Pitch is clearly lower than usual. Loudness range is somewhat narrower than usual.
+p033,rainbow_04_fast,style,fast,Loudness is clearly higher than usual. Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual.
+p033,rainbow_04_highpitch,style,highpitch,Pitch range is much wider than usual. Pitch is clearly higher than usual. Loudness is somewhat higher than usual.
+p033,rainbow_04_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p033,rainbow_04_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Brightness is somewhat lower than usual. Voice clarity is clearly lower than usual.
+p033,rainbow_04_slow,style,slow,Pitch is somewhat lower than usual. Speaking rate is somewhat slower than usual.
+p033,rainbow_04_whisper,style,whisper,Brightness is much lower than usual. Loudness range is somewhat narrower than usual. Vowel resonance is clearly higher than usual.
+p033,rainbow_05_fast,style,fast,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Vowel resonance is somewhat lower than usual.
+p033,rainbow_05_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Pitch range is much wider than usual.
+p033,rainbow_05_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p033,rainbow_05_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Voice clarity is somewhat lower than usual.
+p033,rainbow_05_slow,style,slow,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Speaking rate is somewhat slower than usual.
+p033,rainbow_05_whisper,style,whisper,Pitch range is somewhat narrower than usual. Loudness range is somewhat narrower than usual. Speaking rate is somewhat faster than usual.
+p033,rainbow_06_fast,style,fast,Loudness is clearly higher than usual. Brightness is clearly higher than usual. Voice clarity is much lower than usual.
+p033,rainbow_06_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is much wider than usual. Loudness is clearly higher than usual.
+p033,rainbow_06_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p033,rainbow_06_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Pitch range is somewhat wider than usual. Voice clarity is clearly lower than usual.
+p033,rainbow_06_slow,style,slow,Pitch range is clearly wider than usual. Speaking rate is somewhat slower than usual.
+p033,rainbow_06_whisper,style,whisper,Vowel resonance is clearly higher than usual. Brightness is clearly lower than usual. Pitch range is clearly wider than usual.
+p033,rainbow_07_fast,style,fast,Loudness is clearly higher than usual. Voice clarity is much lower than usual. Vowel resonance is somewhat lower than usual.
+p033,rainbow_07_highpitch,style,highpitch,Loudness is clearly higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p033,rainbow_07_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p033,rainbow_07_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Voice clarity is clearly lower than usual.
+p033,rainbow_07_slow,style,slow,Pitch range is somewhat wider than usual. Speaking rate is somewhat slower than usual.
+p033,rainbow_07_whisper,style,whisper,Pitch range is somewhat wider than usual. Pitch is somewhat lower than usual. Speaking rate is somewhat faster than usual.
+p033,rainbow_08_fast,style,fast,Loudness is clearly higher than usual. Vowel resonance is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p033,rainbow_08_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p033,rainbow_08_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p033,rainbow_08_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Brightness is clearly lower than usual. Vowel resonance is somewhat lower than usual.
+p033,rainbow_08_slow,style,slow,Brightness is much lower than usual. Speaking rate is somewhat slower than usual. Voice clarity is somewhat higher than usual.
+p033,rainbow_08_whisper,style,whisper,Brightness is clearly lower than usual. Voice clarity is clearly higher than usual. Loudness range is somewhat narrower than usual.
+p033,sentences_01_fast,style,fast,Vowel resonance is somewhat higher than usual. Voice clarity is somewhat lower than usual.
+p033,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is much wider than usual. Loudness is clearly higher than usual.
+p033,sentences_01_loud,style,loud,Pitch is much higher than usual. Loudness range is much wider than usual. Loudness is much higher than usual.
+p033,sentences_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Voice clarity is clearly lower than usual. Pauses are somewhat longer than usual.
+p033,sentences_01_slow,style,slow,Pauses are clearly longer than usual. Loudness is somewhat lower than usual. Vowel resonance is somewhat higher than usual.
+p033,sentences_01_whisper,style,whisper,Loudness is somewhat lower than usual. Vowel resonance is clearly higher than usual. Pitch is somewhat lower than usual.
+p033,sentences_02_fast,style,fast,Pitch range is much wider than usual. Loudness is clearly higher than usual. Timbre change is clearly faster than usual.
+p033,sentences_02_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is much wider than usual. Loudness is clearly higher than usual.
+p033,sentences_02_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p033,sentences_02_lowpitch,style,lowpitch,Pitch is much lower than usual. Voice clarity is clearly lower than usual. Brightness is somewhat lower than usual.
+p033,sentences_02_slow,style,slow,Pauses are somewhat longer than usual. Speaking rate is clearly slower than usual. Brightness is somewhat lower than usual.
+p033,sentences_02_whisper,style,whisper,Vowel resonance is clearly higher than usual. Pitch is somewhat lower than usual. Pitch range is clearly wider than usual.
+p045,rainbow_01_fast,style,fast,Loudness is much higher than usual. Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual.
+p045,rainbow_01_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_01_loud,style,loud,Loudness is clearly higher than usual. Timbre change is much faster than usual. Loudness range is clearly wider than usual.
+p045,rainbow_01_lowpitch,style,lowpitch,Timbre change is clearly faster than usual. Brightness is somewhat lower than usual. Pitch range is somewhat wider than usual.
+p045,rainbow_01_slow,style,slow,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Brightness is clearly lower than usual.
+p045,rainbow_01_whisper,style,whisper,Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p045,rainbow_02_fast,style,fast,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_02_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_02_loud,style,loud,Loudness is much higher than usual. Timbre change is much faster than usual. Loudness range is much wider than usual.
+p045,rainbow_02_lowpitch,style,lowpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Vowel resonance is clearly lower than usual.
+p045,rainbow_02_slow,style,slow,Loudness range is somewhat narrower than usual. Loudness is somewhat lower than usual. Brightness is somewhat lower than usual.
+p045,rainbow_02_whisper,style,whisper,Loudness range is clearly narrower than usual. Brightness is somewhat lower than usual. Speaking rate is somewhat faster than usual.
+p045,rainbow_03_fast,style,fast,Loudness is much higher than usual. Loudness range is clearly wider than usual. Pauses are somewhat shorter than usual.
+p045,rainbow_03_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_03_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_03_lowpitch,style,lowpitch,Loudness is clearly higher than usual. Pitch is somewhat lower than usual. Vowel resonance is clearly lower than usual.
+p045,rainbow_03_slow,style,slow,Loudness range is somewhat narrower than usual. Timbre change is clearly slower than usual. Brightness is somewhat lower than usual.
+p045,rainbow_03_whisper,style,whisper,Pitch movement is much faster than usual. Brightness is clearly lower than usual. Pauses are somewhat shorter than usual.
+p045,rainbow_04_fast,style,fast,Loudness is clearly higher than usual. Vowel resonance is clearly lower than usual. Pauses are somewhat shorter than usual.
+p045,rainbow_04_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_04_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_04_lowpitch,style,lowpitch,Loudness is clearly higher than usual. Pitch is somewhat lower than usual. Vowel resonance is clearly lower than usual.
+p045,rainbow_04_slow,style,slow,Brightness is somewhat lower than usual. Timbre change is somewhat slower than usual.
+p045,rainbow_04_whisper,style,whisper,Loudness range is much narrower than usual. Loudness is clearly lower than usual. Brightness is clearly lower than usual.
+p045,rainbow_05_fast,style,fast,Loudness is clearly higher than usual. Vowel resonance is clearly lower than usual. Pitch range is somewhat narrower than usual.
+p045,rainbow_05_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p045,rainbow_05_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_05_lowpitch,style,lowpitch,Pauses are somewhat shorter than usual. Pitch is somewhat lower than usual. Vowel resonance is clearly lower than usual.
+p045,rainbow_05_slow,style,slow,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Pitch is somewhat lower than usual.
+p045,rainbow_05_whisper,style,whisper,Loudness range is much narrower than usual. Loudness is clearly lower than usual. Brightness is clearly lower than usual.
+p045,rainbow_06_fast,style,fast,Loudness is clearly higher than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual.
+p045,rainbow_06_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_06_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_06_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Pitch range is clearly wider than usual. Loudness range is clearly narrower than usual.
+p045,rainbow_06_slow,style,slow,Pitch movement is somewhat slower than usual. Pauses are somewhat shorter than usual.
+p045,rainbow_06_whisper,style,whisper,Loudness range is much narrower than usual. Loudness is much lower than usual. Speaking rate is somewhat faster than usual.
+p045,rainbow_07_fast,style,fast,Vowel resonance is clearly lower than usual. Pitch is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p045,rainbow_07_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p045,rainbow_07_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_07_lowpitch,style,lowpitch,Loudness range is somewhat narrower than usual. Brightness is clearly lower than usual. Timbre change is somewhat slower than usual.
+p045,rainbow_07_slow,style,slow,Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual. Timbre change is clearly slower than usual.
+p045,rainbow_07_whisper,style,whisper,Loudness range is much narrower than usual. Loudness is much lower than usual. Timbre change is much slower than usual.
+p045,rainbow_08_fast,style,fast,Speaking rate is somewhat faster than usual. Loudness is clearly higher than usual. Pitch range is somewhat narrower than usual.
+p045,rainbow_08_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_08_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,rainbow_08_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Pitch is clearly lower than usual. Timbre change is clearly slower than usual.
+p045,rainbow_08_slow,style,slow,Timbre change is clearly slower than usual. Voice clarity is somewhat higher than usual. Brightness is somewhat lower than usual.
+p045,rainbow_08_whisper,style,whisper,Loudness range is much narrower than usual. Loudness is clearly lower than usual. Timbre change is much slower than usual.
+p045,sentences_01_fast,style,fast,Loudness is somewhat lower than usual. Loudness range is somewhat narrower than usual. Timbre change is somewhat slower than usual.
+p045,sentences_01_highpitch,style,highpitch,Pitch is clearly higher than usual. Timbre change is much faster than usual. Loudness range is much wider than usual.
+p045,sentences_01_loud,style,loud,Loudness range is much wider than usual. Loudness is much higher than usual. Timbre change is much faster than usual.
+p045,sentences_01_lowpitch,style,lowpitch,Pitch range is much wider than usual. Pitch is clearly lower than usual. Loudness range is clearly narrower than usual.
+p045,sentences_01_slow,style,slow,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Timbre change is clearly slower than usual.
+p045,sentences_01_whisper,style,whisper,Loudness is much lower than usual. Loudness range is much narrower than usual. Timbre change is much slower than usual.
+p045,sentences_02_fast,style,fast,Speaking rate is somewhat faster than usual. Pitch is somewhat lower than usual. Loudness is somewhat higher than usual.
+p045,sentences_02_highpitch,style,highpitch,Timbre change is much faster than usual. Pitch is clearly higher than usual. Loudness is clearly higher than usual.
+p045,sentences_02_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p045,sentences_02_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Pitch is somewhat lower than usual.
+p045,sentences_02_slow,style,slow,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Pitch is somewhat lower than usual.
+p045,sentences_02_whisper,style,whisper,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Timbre change is clearly slower than usual.
+p055,rainbow_01_fast,style,fast,The voice stays close to usual. No feature stands out.
+p055,rainbow_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Timbre change is clearly faster than usual.
+p055,rainbow_01_loud,style,loud,Loudness is clearly higher than usual. Brightness is clearly higher than usual. Pitch is somewhat higher than usual.
+p055,rainbow_01_lowpitch,style,lowpitch,Pitch movement is clearly faster than usual. Pitch range is somewhat narrower than usual. Speaking rate is somewhat faster than usual.
+p055,rainbow_01_slow,style,slow,The voice stays close to usual. No feature stands out.
+p055,rainbow_01_whisper,style,whisper,Voice clarity is somewhat lower than usual. Pauses are much longer than usual. Pitch is much higher than usual.
+p055,rainbow_02_fast,style,fast,Pitch movement is somewhat faster than usual. Pauses are somewhat shorter than usual. Speaking rate is somewhat faster than usual.
+p055,rainbow_02_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Timbre change is clearly faster than usual.
+p055,rainbow_02_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p055,rainbow_02_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Vowel resonance is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p055,rainbow_02_slow,style,slow,Voice clarity is somewhat higher than usual. Other features stay close to usual.
+p055,rainbow_02_whisper,style,whisper,Voice clarity is somewhat higher than usual. Vowel resonance is much higher than usual. Pitch is much higher than usual.
+p055,rainbow_03_fast,style,fast,Loudness is somewhat higher than usual. Speaking rate is clearly faster than usual. Brightness is somewhat higher than usual.
+p055,rainbow_03_highpitch,style,highpitch,Pitch is much higher than usual. Voice clarity is much higher than usual. Pitch range is somewhat wider than usual.
+p055,rainbow_03_loud,style,loud,Loudness is clearly higher than usual. Brightness is clearly higher than usual. Loudness range is clearly wider than usual.
+p055,rainbow_03_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Pitch movement is somewhat faster than usual. Voice clarity is somewhat lower than usual.
+p055,rainbow_03_slow,style,slow,The voice stays close to usual. No feature stands out.
+p055,rainbow_03_whisper,style,whisper,Voice clarity is somewhat higher than usual. Pitch range is much wider than usual. Pauses are much longer than usual.
+p055,rainbow_04_fast,style,fast,Vowel resonance is somewhat lower than usual. Other features stay close to usual.
+p055,rainbow_04_highpitch,style,highpitch,Pitch is clearly higher than usual. Loudness is clearly higher than usual. Brightness is somewhat higher than usual.
+p055,rainbow_04_loud,style,loud,Loudness is clearly higher than usual. Loudness range is somewhat wider than usual. Brightness is clearly higher than usual.
+p055,rainbow_04_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p055,rainbow_04_slow,style,slow,Pitch movement is clearly faster than usual. Other features stay close to usual.
+p055,rainbow_04_whisper,style,whisper,Pitch is much higher than usual. Pitch range is much wider than usual. Voice clarity is somewhat lower than usual.
+p055,rainbow_05_fast,style,fast,Speaking rate is somewhat faster than usual. Voice clarity is somewhat lower than usual.
+p055,rainbow_05_highpitch,style,highpitch,Pitch is clearly higher than usual. Loudness is clearly higher than usual. Loudness range is somewhat wider than usual.
+p055,rainbow_05_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p055,rainbow_05_lowpitch,style,lowpitch,Speaking rate is clearly faster than usual. Voice clarity is somewhat lower than usual.
+p055,rainbow_05_slow,style,slow,Vowel resonance is somewhat higher than usual. Other features stay close to usual.
+p055,rainbow_05_whisper,style,whisper,Pitch range is much wider than usual. Voice clarity is somewhat lower than usual. Pitch is much higher than usual.
+p055,rainbow_06_fast,style,fast,Speaking rate is somewhat faster than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p055,rainbow_06_highpitch,style,highpitch,Pitch is clearly higher than usual. Loudness is clearly higher than usual. Brightness is somewhat higher than usual.
+p055,rainbow_06_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p055,rainbow_06_lowpitch,style,lowpitch,Speaking rate is somewhat faster than usual. Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p055,rainbow_06_slow,style,slow,Pitch movement is clearly faster than usual. Voice clarity is clearly lower than usual. Vowel resonance is somewhat higher than usual.
+p055,rainbow_06_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Pauses are much longer than usual.
+p055,rainbow_07_fast,style,fast,Loudness is somewhat higher than usual. Vowel resonance is somewhat lower than usual. Brightness is clearly higher than usual.
+p055,rainbow_07_highpitch,style,highpitch,Speaking rate is clearly faster than usual. Pitch is clearly higher than usual. Brightness is somewhat higher than usual.
+p055,rainbow_07_loud,style,loud,Loudness is clearly higher than usual. Brightness is clearly higher than usual. Vowel resonance is clearly lower than usual.
+p055,rainbow_07_lowpitch,style,lowpitch,Speaking rate is clearly faster than usual. Pitch range is somewhat narrower than usual. Pitch is somewhat lower than usual.
+p055,rainbow_07_slow,style,slow,Speaking rate is somewhat faster than usual. Pitch range is somewhat narrower than usual. Voice clarity is somewhat lower than usual.
+p055,rainbow_07_whisper,style,whisper,Voice clarity is clearly lower than usual. Pitch is much higher than usual. Pitch range is much wider than usual.
+p055,rainbow_08_fast,style,fast,Pitch range is somewhat narrower than usual. Loudness is somewhat higher than usual. Vowel resonance is somewhat lower than usual.
+p055,rainbow_08_highpitch,style,highpitch,Loudness is somewhat higher than usual. Pitch is somewhat higher than usual. Pitch movement is somewhat slower than usual.
+p055,rainbow_08_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Vowel resonance is somewhat lower than usual.
+p055,rainbow_08_lowpitch,style,lowpitch,Pitch range is somewhat narrower than usual. Vowel resonance is somewhat lower than usual. Voice clarity is somewhat higher than usual.
+p055,rainbow_08_slow,style,slow,Voice clarity is somewhat higher than usual. Pitch range is somewhat narrower than usual. Brightness is somewhat lower than usual.
+p055,rainbow_08_whisper,style,whisper,Pitch is much higher than usual. Voice clarity is somewhat lower than usual. Pitch range is much wider than usual.
+p055,sentences_01_fast,style,fast,Loudness is clearly higher than usual. Loudness range is somewhat wider than usual. Pitch range is somewhat wider than usual.
+p055,sentences_01_highpitch,style,highpitch,Timbre change is clearly faster than usual. Pitch is clearly higher than usual. Loudness is clearly higher than usual.
+p055,sentences_01_loud,style,loud,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p055,sentences_01_lowpitch,style,lowpitch,Pitch range is somewhat narrower than usual. Pitch is somewhat lower than usual.
+p055,sentences_01_slow,style,slow,Pitch range is somewhat narrower than usual. Other features stay close to usual.
+p055,sentences_01_whisper,style,whisper,Pitch range is much wider than usual. Voice clarity is clearly lower than usual. Pitch is much higher than usual.
+p055,sentences_02_fast,style,fast,Pitch range is clearly wider than usual. Pitch is somewhat higher than usual. Loudness is somewhat higher than usual.
+p055,sentences_02_highpitch,style,highpitch,Pitch is clearly higher than usual. Pitch range is much wider than usual. Loudness is somewhat higher than usual.
+p055,sentences_02_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p055,sentences_02_lowpitch,style,lowpitch,Pitch range is somewhat narrower than usual. Other features stay close to usual.
+p055,sentences_02_slow,style,slow,The voice stays close to usual. No feature stands out.
+p055,sentences_02_whisper,style,whisper,Pitch range is much wider than usual. Voice clarity is clearly lower than usual. Vowel resonance is clearly higher than usual.
+p057,rainbow_01_fast,style,fast,Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual. Pitch is somewhat lower than usual.
+p057,rainbow_01_highpitch,style,highpitch,Speaking rate is somewhat faster than usual. Other features stay close to usual.
+p057,rainbow_01_loud,style,loud,Speaking rate is somewhat faster than usual. Pitch range is somewhat narrower than usual. Loudness is somewhat higher than usual.
+p057,rainbow_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Pitch range is somewhat narrower than usual.
+p057,rainbow_01_slow,style,slow,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Pitch is clearly lower than usual.
+p057,rainbow_01_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Pitch range is much wider than usual.
+p057,rainbow_02_fast,style,fast,Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_02_highpitch,style,highpitch,Pitch movement is much faster than usual. Vowel resonance is somewhat lower than usual. Pitch range is somewhat wider than usual.
+p057,rainbow_02_loud,style,loud,Loudness is clearly higher than usual. Vowel resonance is clearly lower than usual. Loudness range is clearly wider than usual.
+p057,rainbow_02_lowpitch,style,lowpitch,Loudness range is somewhat narrower than usual. Pitch is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_02_slow,style,slow,Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_02_whisper,style,whisper,Timbre change is much slower than usual. Pitch is much higher than usual. Voice clarity is clearly lower than usual.
+p057,rainbow_03_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Pitch range is somewhat narrower than usual.
+p057,rainbow_03_highpitch,style,highpitch,Pitch is clearly higher than usual. Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_03_loud,style,loud,Loudness is clearly higher than usual. Pitch movement is much faster than usual. Loudness range is clearly wider than usual.
+p057,rainbow_03_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual.
+p057,rainbow_03_slow,style,slow,Loudness range is somewhat narrower than usual. Timbre change is somewhat slower than usual. Vowel resonance is somewhat lower than usual.
+p057,rainbow_03_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Pitch range is much wider than usual.
+p057,rainbow_04_fast,style,fast,Speaking rate is clearly faster than usual. Loudness range is somewhat narrower than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_04_highpitch,style,highpitch,Vowel resonance is somewhat lower than usual. Speaking rate is somewhat faster than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_04_loud,style,loud,Vowel resonance is somewhat lower than usual. Loudness is somewhat higher than usual. Pitch range is somewhat narrower than usual.
+p057,rainbow_04_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual. Brightness is clearly lower than usual.
+p057,rainbow_04_slow,style,slow,Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual. Pitch is somewhat lower than usual.
+p057,rainbow_04_whisper,style,whisper,Pitch is much higher than usual. Timbre change is much slower than usual. Pauses are much longer than usual.
+p057,rainbow_05_fast,style,fast,Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual.
+p057,rainbow_05_highpitch,style,highpitch,Pitch is somewhat higher than usual. Speaking rate is somewhat faster than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_05_loud,style,loud,Loudness is much higher than usual. Pitch is somewhat higher than usual. Timbre change is much faster than usual.
+p057,rainbow_05_lowpitch,style,lowpitch,Brightness is somewhat lower than usual. Pauses are somewhat shorter than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_05_slow,style,slow,Timbre change is somewhat slower than usual. Other features stay close to usual.
+p057,rainbow_05_whisper,style,whisper,Pitch is much higher than usual. Pitch range is much wider than usual. Timbre change is much slower than usual.
+p057,rainbow_06_fast,style,fast,Pauses are somewhat shorter than usual. Brightness is somewhat higher than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_06_highpitch,style,highpitch,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Loudness is somewhat higher than usual.
+p057,rainbow_06_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p057,rainbow_06_lowpitch,style,lowpitch,Pauses are somewhat shorter than usual. Speaking rate is somewhat faster than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_06_slow,style,slow,Loudness range is somewhat narrower than usual. Timbre change is somewhat slower than usual.
+p057,rainbow_06_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Timbre change is much slower than usual.
+p057,rainbow_07_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_07_highpitch,style,highpitch,Pitch is clearly higher than usual. Loudness is somewhat higher than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_07_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Pitch is somewhat higher than usual.
+p057,rainbow_07_lowpitch,style,lowpitch,Brightness is somewhat lower than usual. Pauses are somewhat shorter than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_07_slow,style,slow,Brightness is somewhat lower than usual. Pauses are somewhat shorter than usual. Loudness range is somewhat narrower than usual.
+p057,rainbow_07_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Voice clarity is somewhat higher than usual.
+p057,rainbow_08_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Brightness is somewhat lower than usual.
+p057,rainbow_08_highpitch,style,highpitch,Speaking rate is clearly faster than usual. Loudness is clearly higher than usual. Vowel resonance is somewhat lower than usual.
+p057,rainbow_08_loud,style,loud,Voice clarity is clearly higher than usual. Loudness is much higher than usual. Loudness range is clearly wider than usual.
+p057,rainbow_08_lowpitch,style,lowpitch,Brightness is clearly lower than usual. Loudness range is somewhat narrower than usual. Pauses are somewhat shorter than usual.
+p057,rainbow_08_slow,style,slow,Vowel resonance is somewhat lower than usual. Brightness is somewhat lower than usual.
+p057,rainbow_08_whisper,style,whisper,Pauses are much longer than usual. Pitch is much higher than usual. Voice clarity is clearly lower than usual.
+p057,sentences_01_fast,style,fast,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Pitch is somewhat higher than usual.
+p057,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness range is clearly wider than usual. Pitch range is clearly wider than usual.
+p057,sentences_01_loud,style,loud,Pitch is clearly higher than usual. Loudness range is clearly wider than usual. Pitch range is clearly wider than usual.
+p057,sentences_01_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Loudness is somewhat lower than usual. Pitch range is somewhat wider than usual.
+p057,sentences_01_slow,style,slow,Speaking rate is somewhat slower than usual. Loudness is somewhat lower than usual. Brightness is somewhat lower than usual.
+p057,sentences_01_whisper,style,whisper,Pitch is much higher than usual. Voice clarity is clearly lower than usual. Timbre change is clearly slower than usual.
+p057,sentences_02_fast,style,fast,Pitch range is somewhat wider than usual. Pitch is somewhat higher than usual.
+p057,sentences_02_highpitch,style,highpitch,Pitch is clearly higher than usual. Loudness is clearly higher than usual. Pitch range is clearly wider than usual.
+p057,sentences_02_loud,style,loud,Loudness range is much wider than usual. Loudness is clearly higher than usual. Pitch is clearly higher than usual.
+p057,sentences_02_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Brightness is somewhat lower than usual. Vowel resonance is somewhat higher than usual.
+p057,sentences_02_slow,style,slow,Speaking rate is somewhat slower than usual. Loudness is somewhat lower than usual. Loudness range is somewhat narrower than usual.
+p057,sentences_02_whisper,style,whisper,Pauses are much longer than usual. Pitch range is much wider than usual. Pitch is much higher than usual.
+p063,rainbow_01_fast,style,fast,Brightness is clearly lower than usual. Loudness range is somewhat narrower than usual. Vowel resonance is clearly higher than usual.
+p063,rainbow_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Voice clarity is much higher than usual.
+p063,rainbow_01_loud,style,loud,Loudness is much higher than usual. Brightness is somewhat higher than usual. Loudness range is clearly wider than usual.
+p063,rainbow_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Vowel resonance is clearly lower than usual. Brightness is somewhat lower than usual.
+p063,rainbow_01_slow,style,slow,Loudness range is somewhat narrower than usual. Pitch is somewhat lower than usual. Vowel resonance is clearly higher than usual.
+p063,rainbow_01_whisper,style,whisper,Voice clarity is clearly lower than usual. Pitch is much higher than usual. Pitch range is much wider than usual.
+p063,rainbow_02_fast,style,fast,Vowel resonance is somewhat higher than usual. Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual.
+p063,rainbow_02_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Timbre change is somewhat faster than usual.
+p063,rainbow_02_loud,style,loud,Loudness is much higher than usual. Brightness is somewhat higher than usual. Loudness range is clearly wider than usual.
+p063,rainbow_02_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Vowel resonance is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p063,rainbow_02_slow,style,slow,Loudness range is somewhat narrower than usual. Brightness is clearly lower than usual. Vowel resonance is clearly higher than usual.
+p063,rainbow_02_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Brightness is much higher than usual.
+p063,rainbow_03_fast,style,fast,Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual. Voice clarity is somewhat higher than usual.
+p063,rainbow_03_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is somewhat wider than usual.
+p063,rainbow_03_loud,style,loud,Loudness is clearly higher than usual. Loudness range is somewhat wider than usual. Pauses are somewhat shorter than usual.
+p063,rainbow_03_lowpitch,style,lowpitch,Vowel resonance is clearly lower than usual. Brightness is somewhat lower than usual. Voice clarity is somewhat higher than usual.
+p063,rainbow_03_slow,style,slow,Voice clarity is somewhat higher than usual. Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p063,rainbow_03_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Pitch range is much wider than usual.
+p063,rainbow_04_fast,style,fast,Pauses are somewhat shorter than usual. Brightness is somewhat lower than usual. Speaking rate is somewhat faster than usual.
+p063,rainbow_04_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p063,rainbow_04_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Vowel resonance is somewhat lower than usual.
+p063,rainbow_04_lowpitch,style,lowpitch,Brightness is somewhat lower than usual. Vowel resonance is clearly lower than usual. Pauses are somewhat shorter than usual.
+p063,rainbow_04_slow,style,slow,Brightness is somewhat lower than usual. Voice clarity is somewhat higher than usual. Speaking rate is somewhat faster than usual.
+p063,rainbow_04_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Timbre change is clearly slower than usual.
+p063,rainbow_05_fast,style,fast,Pitch movement is somewhat slower than usual. Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual.
+p063,rainbow_05_highpitch,style,highpitch,Pitch is much higher than usual. Loudness range is clearly wider than usual. Loudness is clearly higher than usual.
+p063,rainbow_05_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Brightness is somewhat higher than usual.
+p063,rainbow_05_lowpitch,style,lowpitch,Vowel resonance is clearly lower than usual. Loudness is somewhat higher than usual. Pitch range is somewhat narrower than usual.
+p063,rainbow_05_slow,style,slow,The voice stays close to usual. No feature stands out.
+p063,rainbow_05_whisper,style,whisper,Pitch is much higher than usual. Voice clarity is much lower than usual. Timbre change is clearly slower than usual.
+p063,rainbow_06_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual.
+p063,rainbow_06_highpitch,style,highpitch,Pitch is much higher than usual. Loudness range is clearly wider than usual. Brightness is somewhat higher than usual.
+p063,rainbow_06_loud,style,loud,Loudness range is much wider than usual. Loudness is much higher than usual. Brightness is somewhat higher than usual.
+p063,rainbow_06_lowpitch,style,lowpitch,Loudness is clearly higher than usual. Loudness range is somewhat wider than usual. Pauses are somewhat shorter than usual.
+p063,rainbow_06_slow,style,slow,Voice clarity is somewhat lower than usual. Other features stay close to usual.
+p063,rainbow_06_whisper,style,whisper,Timbre change is clearly slower than usual. Voice clarity is much lower than usual. Pitch is much higher than usual.
+p063,rainbow_07_fast,style,fast,Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual. Pitch movement is somewhat slower than usual.
+p063,rainbow_07_highpitch,style,highpitch,Pitch is much higher than usual. Voice clarity is much higher than usual. Vowel resonance is much higher than usual.
+p063,rainbow_07_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Vowel resonance is somewhat lower than usual.
+p063,rainbow_07_lowpitch,style,lowpitch,Vowel resonance is clearly lower than usual. Loudness is somewhat higher than usual. Pauses are somewhat shorter than usual.
+p063,rainbow_07_slow,style,slow,Loudness range is clearly narrower than usual. Brightness is clearly lower than usual. Loudness is somewhat lower than usual.
+p063,rainbow_07_whisper,style,whisper,Voice clarity is clearly lower than usual. Pitch is much higher than usual. Pitch range is much wider than usual.
+p063,rainbow_08_fast,style,fast,Vowel resonance is clearly lower than usual. Loudness is somewhat higher than usual. Speaking rate is somewhat faster than usual.
+p063,rainbow_08_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p063,rainbow_08_loud,style,loud,Loudness is much higher than usual. Vowel resonance is clearly lower than usual. Loudness range is clearly wider than usual.
+p063,rainbow_08_lowpitch,style,lowpitch,Vowel resonance is clearly lower than usual. Loudness is clearly higher than usual. Brightness is somewhat lower than usual.
+p063,rainbow_08_slow,style,slow,Pitch is somewhat lower than usual. Vowel resonance is somewhat lower than usual. Pitch movement is somewhat slower than usual.
+p063,rainbow_08_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Vowel resonance is clearly higher than usual.
+p063,sentences_01_fast,style,fast,Loudness range is somewhat wider than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p063,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Brightness is somewhat higher than usual. Loudness range is clearly wider than usual.
+p063,sentences_01_loud,style,loud,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Pitch is somewhat higher than usual.
+p063,sentences_01_lowpitch,style,lowpitch,Loudness range is clearly wider than usual. Loudness is somewhat higher than usual. Vowel resonance is clearly lower than usual.
+p063,sentences_01_slow,style,slow,Speaking rate is somewhat slower than usual. Pauses are somewhat longer than usual.
+p063,sentences_01_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Brightness is much higher than usual.
+p063,sentences_02_fast,style,fast,Loudness range is somewhat wider than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p063,sentences_02_highpitch,style,highpitch,Pitch is much higher than usual. Brightness is clearly higher than usual. Loudness range is much wider than usual.
+p063,sentences_02_loud,style,loud,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Brightness is somewhat higher than usual.
+p063,sentences_02_lowpitch,style,lowpitch,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Vowel resonance is somewhat lower than usual.
+p063,sentences_02_slow,style,slow,Voice clarity is somewhat lower than usual. Speaking rate is somewhat slower than usual. Vowel resonance is somewhat lower than usual.
+p063,sentences_02_whisper,style,whisper,Pitch is much higher than usual. Brightness is much higher than usual. Timbre change is clearly slower than usual.
+p064,rainbow_01_fast,style,fast,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Pitch is clearly lower than usual.
+p064,rainbow_01_highpitch,style,highpitch,Pitch is clearly higher than usual. Pauses are somewhat shorter than usual. Voice clarity is clearly higher than usual.
+p064,rainbow_01_loud,style,loud,Loudness range is somewhat narrower than usual. Pitch range is somewhat narrower than usual. Loudness is somewhat lower than usual.
+p064,rainbow_01_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Brightness is much lower than usual.
+p064,rainbow_01_slow,style,slow,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Pitch is clearly lower than usual.
+p064,rainbow_01_whisper,style,whisper,Loudness range is much narrower than usual. Loudness is much lower than usual. Pitch is clearly lower than usual.
+p064,rainbow_02_fast,style,fast,Loudness range is clearly narrower than usual. Timbre change is somewhat slower than usual. Loudness is somewhat lower than usual.
+p064,rainbow_02_highpitch,style,highpitch,Pitch is clearly higher than usual. Speaking rate is somewhat faster than usual. Pauses are somewhat shorter than usual.
+p064,rainbow_02_loud,style,loud,Timbre change is somewhat slower than usual. Other features stay close to usual.
+p064,rainbow_02_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Brightness is much lower than usual. Pitch is clearly lower than usual.
+p064,rainbow_02_slow,style,slow,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Brightness is clearly lower than usual.
+p064,rainbow_02_whisper,style,whisper,Pitch is clearly lower than usual. Loudness is much lower than usual. Loudness range is much narrower than usual.
+p064,rainbow_03_fast,style,fast,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Speaking rate is clearly faster than usual.
+p064,rainbow_03_highpitch,style,highpitch,Pitch is clearly higher than usual. Pitch range is somewhat narrower than usual. Speaking rate is somewhat faster than usual.
+p064,rainbow_03_loud,style,loud,Pitch range is somewhat narrower than usual. Vowel resonance is somewhat lower than usual. Loudness range is somewhat narrower than usual.
+p064,rainbow_03_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Brightness is much lower than usual. Loudness is clearly lower than usual.
+p064,rainbow_03_slow,style,slow,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Pitch is clearly lower than usual.
+p064,rainbow_03_whisper,style,whisper,Pitch is much lower than usual. Loudness range is much narrower than usual. Loudness is much lower than usual.
+p064,rainbow_04_fast,style,fast,Pitch range is somewhat narrower than usual. Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual.
+p064,rainbow_04_highpitch,style,highpitch,Pitch is clearly higher than usual. Speaking rate is clearly faster than usual. Pitch range is somewhat narrower than usual.
+p064,rainbow_04_loud,style,loud,Vowel resonance is somewhat lower than usual. Speaking rate is somewhat faster than usual.
+p064,rainbow_04_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Pitch is clearly lower than usual. Brightness is much lower than usual.
+p064,rainbow_04_slow,style,slow,Loudness is much lower than usual. Loudness range is clearly narrower than usual. Pitch is clearly lower than usual.
+p064,rainbow_04_whisper,style,whisper,Pitch is much lower than usual. Loudness range is much narrower than usual. Loudness is much lower than usual.
+p064,rainbow_05_fast,style,fast,Speaking rate is clearly faster than usual. Brightness is somewhat higher than usual. Pitch range is somewhat narrower than usual.
+p064,rainbow_05_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p064,rainbow_05_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Timbre change is somewhat faster than usual.
+p064,rainbow_05_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Pitch is clearly lower than usual. Loudness is clearly lower than usual.
+p064,rainbow_05_slow,style,slow,Pitch is somewhat lower than usual. Loudness is clearly lower than usual. Loudness range is somewhat narrower than usual.
+p064,rainbow_05_whisper,style,whisper,Pitch is clearly lower than usual. Loudness is clearly lower than usual. Loudness range is clearly narrower than usual.
+p064,rainbow_06_fast,style,fast,Speaking rate is clearly faster than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p064,rainbow_06_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p064,rainbow_06_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p064,rainbow_06_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Brightness is clearly lower than usual.
+p064,rainbow_06_slow,style,slow,Loudness is clearly lower than usual. Pitch is somewhat lower than usual. Vowel resonance is clearly higher than usual.
+p064,rainbow_06_whisper,style,whisper,Pitch range is much wider than usual. Pitch is clearly lower than usual. Loudness range is clearly narrower than usual.
+p064,rainbow_07_fast,style,fast,Speaking rate is somewhat faster than usual. Pauses are somewhat shorter than usual. Pitch range is somewhat narrower than usual.
+p064,rainbow_07_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is clearly wider than usual.
+p064,rainbow_07_loud,style,loud,Loudness is somewhat higher than usual. Speaking rate is somewhat faster than usual. Pitch range is somewhat narrower than usual.
+p064,rainbow_07_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Loudness is clearly lower than usual.
+p064,rainbow_07_slow,style,slow,Pitch is somewhat lower than usual. Vowel resonance is clearly higher than usual. Loudness is somewhat lower than usual.
+p064,rainbow_07_whisper,style,whisper,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Loudness is clearly lower than usual.
+p064,rainbow_08_fast,style,fast,Speaking rate is clearly faster than usual. Voice clarity is somewhat higher than usual. Pitch range is somewhat narrower than usual.
+p064,rainbow_08_highpitch,style,highpitch,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is clearly wider than usual.
+p064,rainbow_08_loud,style,loud,Loudness is clearly higher than usual. Pitch is somewhat higher than usual. Loudness range is clearly wider than usual.
+p064,rainbow_08_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Pitch is somewhat lower than usual. Brightness is much lower than usual.
+p064,rainbow_08_slow,style,slow,Speaking rate is clearly slower than usual. Loudness is somewhat lower than usual. Vowel resonance is somewhat higher than usual.
+p064,rainbow_08_whisper,style,whisper,Pitch range is much wider than usual. Pitch is clearly lower than usual. Loudness is clearly lower than usual.
+p064,sentences_01_fast,style,fast,Loudness is somewhat higher than usual. Speaking rate is somewhat faster than usual. Timbre change is somewhat faster than usual.
+p064,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p064,sentences_01_loud,style,loud,Loudness is clearly higher than usual. Loudness range is somewhat wider than usual. Timbre change is clearly faster than usual.
+p064,sentences_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Brightness is much lower than usual.
+p064,sentences_01_slow,style,slow,Pitch is clearly lower than usual. Loudness is clearly lower than usual. Loudness range is clearly narrower than usual.
+p064,sentences_01_whisper,style,whisper,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Vowel resonance is much higher than usual.
+p064,sentences_02_fast,style,fast,Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual. Speaking rate is clearly faster than usual.
+p064,sentences_02_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is much higher than usual.
+p064,sentences_02_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Timbre change is clearly faster than usual.
+p064,sentences_02_lowpitch,style,lowpitch,Voice clarity is clearly higher than usual. Brightness is much lower than usual. Loudness range is somewhat narrower than usual.
+p064,sentences_02_slow,style,slow,Pitch is clearly lower than usual. Loudness is clearly lower than usual. Loudness range is clearly narrower than usual.
+p064,sentences_02_whisper,style,whisper,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Vowel resonance is much higher than usual.
+p070,rainbow_01_fast,style,fast,Speaking rate is clearly faster than usual. Pitch is somewhat lower than usual. Loudness range is somewhat narrower than usual.
+p070,rainbow_01_highpitch,style,highpitch,Pitch is much higher than usual. Vowel resonance is much higher than usual. Pitch range is clearly wider than usual.
+p070,rainbow_01_loud,style,loud,Pitch range is somewhat narrower than usual. Pauses are somewhat shorter than usual. Vowel resonance is somewhat lower than usual.
+p070,rainbow_01_lowpitch,style,lowpitch,Pitch is much lower than usual. Loudness range is somewhat narrower than usual. Pitch range is clearly wider than usual.
+p070,rainbow_01_slow,style,slow,Loudness range is clearly narrower than usual. Loudness is clearly lower than usual. Pitch is clearly lower than usual.
+p070,rainbow_01_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Brightness is much higher than usual.
+p070,rainbow_02_fast,style,fast,Pitch is clearly lower than usual. Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual.
+p070,rainbow_02_highpitch,style,highpitch,Pitch is much higher than usual. Vowel resonance is much higher than usual. Pitch range is clearly wider than usual.
+p070,rainbow_02_loud,style,loud,Loudness is clearly higher than usual. Brightness is clearly higher than usual. Loudness range is clearly wider than usual.
+p070,rainbow_02_lowpitch,style,lowpitch,Pitch range is much wider than usual. Pitch is somewhat lower than usual. Voice clarity is clearly lower than usual.
+p070,rainbow_02_slow,style,slow,Loudness range is somewhat narrower than usual. Pitch range is clearly wider than usual. Loudness is clearly lower than usual.
+p070,rainbow_02_whisper,style,whisper,Voice clarity is clearly lower than usual. Pitch range is much wider than usual. Pitch is much higher than usual.
+p070,rainbow_03_fast,style,fast,Pauses are somewhat shorter than usual. Speaking rate is clearly faster than usual. Brightness is somewhat lower than usual.
+p070,rainbow_03_highpitch,style,highpitch,Pitch is much higher than usual. Voice clarity is much higher than usual. Pitch range is somewhat wider than usual.
+p070,rainbow_03_loud,style,loud,Loudness range is somewhat wider than usual. Loudness is somewhat higher than usual. Timbre change is somewhat faster than usual.
+p070,rainbow_03_lowpitch,style,lowpitch,Pitch range is much wider than usual. Pitch is clearly lower than usual. Vowel resonance is clearly lower than usual.
+p070,rainbow_03_slow,style,slow,Pitch is somewhat lower than usual. Pitch range is clearly wider than usual. Speaking rate is somewhat slower than usual.
+p070,rainbow_03_whisper,style,whisper,Voice clarity is much lower than usual. Pitch range is much wider than usual. Pitch is much higher than usual.
+p070,rainbow_04_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Pitch range is somewhat narrower than usual.
+p070,rainbow_04_highpitch,style,highpitch,Pitch is much higher than usual. Vowel resonance is much higher than usual. Pitch range is somewhat wider than usual.
+p070,rainbow_04_loud,style,loud,Brightness is somewhat higher than usual. Loudness is somewhat higher than usual. Pitch is somewhat higher than usual.
+p070,rainbow_04_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Vowel resonance is clearly lower than usual. Pitch range is somewhat wider than usual.
+p070,rainbow_04_slow,style,slow,Loudness range is somewhat narrower than usual. Loudness is somewhat lower than usual. Timbre change is clearly slower than usual.
+p070,rainbow_04_whisper,style,whisper,Voice clarity is much lower than usual. Pitch range is much wider than usual. Pitch is much higher than usual.
+p070,rainbow_05_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Loudness is somewhat higher than usual.
+p070,rainbow_05_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is clearly wider than usual. Vowel resonance is much higher than usual.
+p070,rainbow_05_loud,style,loud,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p070,rainbow_05_lowpitch,style,lowpitch,Vowel resonance is clearly lower than usual. Voice clarity is somewhat lower than usual.
+p070,rainbow_05_slow,style,slow,Speaking rate is somewhat slower than usual. Timbre change is somewhat slower than usual.
+p070,rainbow_05_whisper,style,whisper,Pitch range is much wider than usual. Pitch is much higher than usual. Voice clarity is somewhat lower than usual.
+p070,rainbow_06_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual. Voice clarity is somewhat lower than usual.
+p070,rainbow_06_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is much wider than usual. Vowel resonance is much higher than usual.
+p070,rainbow_06_loud,style,loud,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Brightness is clearly higher than usual.
+p070,rainbow_06_lowpitch,style,lowpitch,Pitch range is clearly wider than usual. Pitch is somewhat lower than usual. Voice clarity is clearly lower than usual.
+p070,rainbow_06_slow,style,slow,Pitch range is clearly wider than usual. Loudness range is somewhat narrower than usual. Loudness is somewhat lower than usual.
+p070,rainbow_06_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Brightness is much higher than usual.
+p070,rainbow_07_fast,style,fast,Speaking rate is clearly faster than usual. Pauses are somewhat shorter than usual.
+p070,rainbow_07_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is clearly wider than usual. Voice clarity is much higher than usual.
+p070,rainbow_07_loud,style,loud,Loudness is clearly higher than usual. Pitch is clearly higher than usual. Loudness range is somewhat wider than usual.
+p070,rainbow_07_lowpitch,style,lowpitch,Vowel resonance is much lower than usual. Pitch is somewhat lower than usual. Pauses are somewhat shorter than usual.
+p070,rainbow_07_slow,style,slow,Loudness range is somewhat narrower than usual. Loudness is somewhat lower than usual. Brightness is somewhat lower than usual.
+p070,rainbow_07_whisper,style,whisper,Voice clarity is much lower than usual. Pitch is much higher than usual. Pauses are much longer than usual.
+p070,rainbow_08_fast,style,fast,Speaking rate is clearly faster than usual. Loudness is clearly higher than usual. Timbre change is clearly faster than usual.
+p070,rainbow_08_highpitch,style,highpitch,Pitch is much higher than usual. Timbre change is clearly faster than usual. Loudness is clearly higher than usual.
+p070,rainbow_08_loud,style,loud,Timbre change is much faster than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p070,rainbow_08_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Vowel resonance is clearly lower than usual. Loudness is somewhat higher than usual.
+p070,rainbow_08_slow,style,slow,Pitch range is somewhat narrower than usual. Voice clarity is somewhat higher than usual. Brightness is somewhat lower than usual.
+p070,rainbow_08_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Pitch range is much wider than usual.
+p070,sentences_01_fast,style,fast,Speaking rate is somewhat faster than usual. Loudness is somewhat higher than usual. Pitch movement is somewhat faster than usual.
+p070,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Timbre change is clearly faster than usual. Loudness is clearly higher than usual.
+p070,sentences_01_loud,style,loud,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Pitch range is somewhat narrower than usual.
+p070,sentences_01_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Voice clarity is much lower than usual. Vowel resonance is clearly lower than usual.
+p070,sentences_01_slow,style,slow,Pitch is clearly lower than usual. Pitch range is somewhat wider than usual. Vowel resonance is somewhat lower than usual.
+p070,sentences_01_whisper,style,whisper,Voice clarity is much lower than usual. Pitch range is much wider than usual. Pitch is much higher than usual.
+p070,sentences_02_fast,style,fast,Speaking rate is somewhat faster than usual. Loudness is somewhat higher than usual. Pauses are somewhat shorter than usual.
+p070,sentences_02_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is somewhat wider than usual. Voice clarity is much higher than usual.
+p070,sentences_02_loud,style,loud,Loudness range is much wider than usual. Loudness is clearly higher than usual. Brightness is clearly higher than usual.
+p070,sentences_02_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Vowel resonance is much lower than usual. Loudness range is somewhat wider than usual.
+p070,sentences_02_slow,style,slow,Pitch is clearly lower than usual. Pitch range is clearly narrower than usual. Loudness is somewhat lower than usual.
+p070,sentences_02_whisper,style,whisper,Pitch is much higher than usual. Pauses are much longer than usual. Brightness is much higher than usual.
+p091,rainbow_01_fast,style,fast,Loudness is clearly higher than usual. Pitch movement is somewhat faster than usual. Loudness range is somewhat wider than usual.
+p091,rainbow_01_highpitch,style,highpitch,Pitch is much higher than usual. Pitch range is much wider than usual. Loudness is clearly higher than usual.
+p091,rainbow_01_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Vowel resonance is clearly higher than usual.
+p091,rainbow_01_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Pitch is clearly lower than usual. Pitch range is somewhat narrower than usual.
+p091,rainbow_01_slow,style,slow,Loudness range is clearly narrower than usual. Pitch range is somewhat narrower than usual. Pitch is somewhat lower than usual.
+p091,rainbow_01_whisper,style,whisper,Pitch is much higher than usual. Pitch range is much wider than usual. Brightness is much higher than usual.
+p091,rainbow_02_fast,style,fast,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p091,rainbow_02_highpitch,style,highpitch,Pitch is much higher than usual. Timbre change is clearly faster than usual. Loudness is clearly higher than usual.
+p091,rainbow_02_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p091,rainbow_02_lowpitch,style,lowpitch,Loudness range is somewhat narrower than usual. Pitch is somewhat lower than usual. Voice clarity is clearly lower than usual.
+p091,rainbow_02_slow,style,slow,Pitch range is somewhat narrower than usual. Timbre change is somewhat slower than usual.
+p091,rainbow_02_whisper,style,whisper,Pitch is much higher than usual. Voice clarity is clearly lower than usual. Pitch range is much wider than usual.
+p091,rainbow_03_fast,style,fast,Pitch is clearly higher than usual. Loudness is much higher than usual. Loudness range is clearly wider than usual.
+p091,rainbow_03_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p091,rainbow_03_loud,style,loud,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p091,rainbow_03_lowpitch,style,lowpitch,Loudness range is clearly narrower than usual. Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p091,rainbow_03_slow,style,slow,Timbre change is somewhat slower than usual. Other features stay close to usual.
+p091,rainbow_03_whisper,style,whisper,Voice clarity is somewhat lower than usual. Pitch is much higher than usual. Brightness is much higher than usual.
+p091,rainbow_04_fast,style,fast,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p091,rainbow_04_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is clearly higher than usual. Pitch range is clearly wider than usual.
+p091,rainbow_04_loud,style,loud,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p091,rainbow_04_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Vowel resonance is much higher than usual. Speaking rate is somewhat faster than usual.
+p091,rainbow_04_slow,style,slow,Loudness range is somewhat narrower than usual. Voice clarity is somewhat lower than usual. Timbre change is somewhat slower than usual.
+p091,rainbow_04_whisper,style,whisper,Voice clarity is somewhat lower than usual. Pitch is much higher than usual. Brightness is much higher than usual.
+p091,rainbow_05_fast,style,fast,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p091,rainbow_05_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p091,rainbow_05_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p091,rainbow_05_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Vowel resonance is somewhat higher than usual. Voice clarity is somewhat lower than usual.
+p091,rainbow_05_slow,style,slow,Pitch range is somewhat wider than usual. Loudness is somewhat higher than usual. Speaking rate is somewhat slower than usual.
+p091,rainbow_05_whisper,style,whisper,Pitch is much higher than usual. Loudness range is much narrower than usual. Loudness is much lower than usual.
+p091,rainbow_06_fast,style,fast,Pitch is clearly higher than usual. Loudness range is clearly wider than usual. Loudness is much higher than usual.
+p091,rainbow_06_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is clearly wider than usual.
+p091,rainbow_06_loud,style,loud,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is much higher than usual.
+p091,rainbow_06_lowpitch,style,lowpitch,Pitch movement is somewhat faster than usual. Brightness is somewhat higher than usual. Voice clarity is clearly lower than usual.
+p091,rainbow_06_slow,style,slow,Pitch range is clearly wider than usual. Speaking rate is somewhat slower than usual. Pitch movement is somewhat faster than usual.
+p091,rainbow_06_whisper,style,whisper,Voice clarity is clearly lower than usual. Pitch is much higher than usual. Brightness is much higher than usual.
+p091,rainbow_07_fast,style,fast,Loudness is much higher than usual. Loudness range is clearly wider than usual. Pitch is clearly higher than usual.
+p091,rainbow_07_highpitch,style,highpitch,Timbre change is much faster than usual. Pitch is much higher than usual. Loudness is much higher than usual.
+p091,rainbow_07_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is much higher than usual.
+p091,rainbow_07_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Loudness range is somewhat narrower than usual. Speaking rate is somewhat faster than usual.
+p091,rainbow_07_slow,style,slow,The voice stays close to usual. No feature stands out.
+p091,rainbow_07_whisper,style,whisper,Pitch is much higher than usual. Voice clarity is clearly lower than usual. Pitch range is much wider than usual.
+p091,rainbow_08_fast,style,fast,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p091,rainbow_08_highpitch,style,highpitch,Pitch is much higher than usual. Timbre change is much faster than usual. Loudness is much higher than usual.
+p091,rainbow_08_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p091,rainbow_08_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Brightness is somewhat lower than usual. Timbre change is somewhat faster than usual.
+p091,rainbow_08_slow,style,slow,Speaking rate is somewhat slower than usual. Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p091,rainbow_08_whisper,style,whisper,Voice clarity is somewhat lower than usual. Pitch is much higher than usual. Loudness range is much narrower than usual.
+p091,sentences_01_fast,style,fast,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is clearly higher than usual.
+p091,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p091,sentences_01_loud,style,loud,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is much higher than usual.
+p091,sentences_01_lowpitch,style,lowpitch,Pitch is somewhat lower than usual. Pitch range is somewhat narrower than usual. Vowel resonance is somewhat higher than usual.
+p091,sentences_01_slow,style,slow,Speaking rate is somewhat slower than usual. Timbre change is somewhat slower than usual.
+p091,sentences_01_whisper,style,whisper,Pitch is much higher than usual. Voice clarity is clearly lower than usual. Pitch range is much wider than usual.
+p091,sentences_02_fast,style,fast,Pitch range is much wider than usual. Loudness range is clearly wider than usual. Loudness is clearly higher than usual.
+p091,sentences_02_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p091,sentences_02_loud,style,loud,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is clearly higher than usual.
+p091,sentences_02_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Loudness range is clearly narrower than usual. Loudness is somewhat lower than usual.
+p091,sentences_02_slow,style,slow,Speaking rate is somewhat slower than usual. Pitch range is somewhat wider than usual.
+p091,sentences_02_whisper,style,whisper,Voice clarity is clearly lower than usual. Pitch is much higher than usual. Loudness is much lower than usual.
+p095,rainbow_01_fast,style,fast,Pitch range is somewhat narrower than usual. Speaking rate is somewhat faster than usual.
+p095,rainbow_01_highpitch,style,highpitch,Timbre change is much faster than usual. Loudness is much higher than usual. Pitch is clearly higher than usual.
+p095,rainbow_01_loud,style,loud,Loudness is somewhat higher than usual. Timbre change is somewhat faster than usual. Brightness is somewhat higher than usual.
+p095,rainbow_01_lowpitch,style,lowpitch,Pitch range is somewhat narrower than usual. Pitch movement is somewhat faster than usual.
+p095,rainbow_01_slow,style,slow,Loudness range is somewhat narrower than usual. Loudness is somewhat lower than usual. Pitch range is somewhat narrower than usual.
+p095,rainbow_01_whisper,style,whisper,Loudness is clearly lower than usual. Speaking rate is clearly faster than usual. Pitch is somewhat lower than usual.
+p095,rainbow_02_fast,style,fast,Vowel resonance is somewhat lower than usual. Pitch range is somewhat narrower than usual. Speaking rate is clearly faster than usual.
+p095,rainbow_02_highpitch,style,highpitch,Loudness is clearly higher than usual. Timbre change is clearly faster than usual. Pitch is somewhat higher than usual.
+p095,rainbow_02_loud,style,loud,Loudness is clearly higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p095,rainbow_02_lowpitch,style,lowpitch,Pitch range is somewhat narrower than usual. Speaking rate is somewhat faster than usual. Voice clarity is somewhat lower than usual.
+p095,rainbow_02_slow,style,slow,Loudness is somewhat lower than usual. Loudness range is somewhat narrower than usual. Timbre change is somewhat slower than usual.
+p095,rainbow_02_whisper,style,whisper,Loudness is clearly lower than usual. Pitch is somewhat lower than usual. Loudness range is clearly narrower than usual.
+p095,rainbow_03_fast,style,fast,Loudness is somewhat higher than usual. Pitch range is somewhat narrower than usual. Speaking rate is somewhat faster than usual.
+p095,rainbow_03_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p095,rainbow_03_loud,style,loud,Loudness is clearly higher than usual. Pitch is somewhat higher than usual. Loudness range is clearly wider than usual.
+p095,rainbow_03_lowpitch,style,lowpitch,Speaking rate is somewhat faster than usual. Pitch movement is somewhat faster than usual.
+p095,rainbow_03_slow,style,slow,Pitch movement is much faster than usual. Loudness is clearly lower than usual. Loudness range is somewhat narrower than usual.
+p095,rainbow_03_whisper,style,whisper,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Pitch range is somewhat narrower than usual.
+p095,rainbow_04_fast,style,fast,Pitch range is somewhat narrower than usual. Loudness is somewhat higher than usual. Speaking rate is somewhat faster than usual.
+p095,rainbow_04_highpitch,style,highpitch,Loudness is much higher than usual. Pitch is clearly higher than usual. Timbre change is much faster than usual.
+p095,rainbow_04_loud,style,loud,Loudness is much higher than usual. Loudness range is clearly wider than usual. Timbre change is much faster than usual.
+p095,rainbow_04_lowpitch,style,lowpitch,Pitch is clearly lower than usual. Speaking rate is somewhat faster than usual. Loudness is somewhat lower than usual.
+p095,rainbow_04_slow,style,slow,Loudness is clearly lower than usual. Pitch is somewhat lower than usual. Loudness range is somewhat narrower than usual.
+p095,rainbow_04_whisper,style,whisper,Pitch is clearly lower than usual. Pitch range is somewhat wider than usual. Loudness is clearly lower than usual.
+p095,rainbow_05_fast,style,fast,Loudness is much higher than usual. Loudness range is clearly wider than usual. Speaking rate is clearly faster than usual.
+p095,rainbow_05_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p095,rainbow_05_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p095,rainbow_05_lowpitch,style,lowpitch,Voice clarity is somewhat lower than usual. Other features stay close to usual.
+p095,rainbow_05_slow,style,slow,Voice clarity is somewhat lower than usual. Vowel resonance is somewhat higher than usual.
+p095,rainbow_05_whisper,style,whisper,Voice clarity is much lower than usual. Pitch range is somewhat wider than usual. Loudness is clearly lower than usual.
+p095,rainbow_06_fast,style,fast,Loudness is much higher than usual. Loudness range is clearly wider than usual. Timbre change is much faster than usual.
+p095,rainbow_06_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is much higher than usual.
+p095,rainbow_06_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is much higher than usual.
+p095,rainbow_06_lowpitch,style,lowpitch,Voice clarity is somewhat lower than usual. Other features stay close to usual.
+p095,rainbow_06_slow,style,slow,Speaking rate is somewhat slower than usual. Vowel resonance is somewhat higher than usual.
+p095,rainbow_06_whisper,style,whisper,Pitch range is somewhat wider than usual. Loudness is clearly lower than usual. Pitch is somewhat lower than usual.
+p095,rainbow_07_fast,style,fast,Loudness is much higher than usual. Loudness range is clearly wider than usual. Timbre change is much faster than usual.
+p095,rainbow_07_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p095,rainbow_07_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p095,rainbow_07_lowpitch,style,lowpitch,Speaking rate is somewhat faster than usual. Loudness range is somewhat narrower than usual.
+p095,rainbow_07_slow,style,slow,Vowel resonance is somewhat higher than usual. Other features stay close to usual.
+p095,rainbow_07_whisper,style,whisper,Pitch range is clearly wider than usual. Speaking rate is clearly faster than usual. Pitch is somewhat lower than usual.
+p095,rainbow_08_fast,style,fast,Loudness is clearly higher than usual. Speaking rate is clearly faster than usual. Timbre change is much faster than usual.
+p095,rainbow_08_highpitch,style,highpitch,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is much higher than usual.
+p095,rainbow_08_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p095,rainbow_08_lowpitch,style,lowpitch,Brightness is clearly lower than usual. Vowel resonance is somewhat lower than usual.
+p095,rainbow_08_slow,style,slow,Pitch is somewhat lower than usual. Brightness is clearly lower than usual. Pitch range is somewhat narrower than usual.
+p095,rainbow_08_whisper,style,whisper,Brightness is much lower than usual. Pitch is clearly lower than usual. Loudness range is clearly narrower than usual.
+p095,sentences_01_fast,style,fast,Timbre change is much faster than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p095,sentences_01_highpitch,style,highpitch,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p095,sentences_01_loud,style,loud,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p095,sentences_01_lowpitch,style,lowpitch,Vowel resonance is somewhat lower than usual. Timbre change is somewhat faster than usual.
+p095,sentences_01_slow,style,slow,Pitch is somewhat higher than usual. Loudness range is somewhat wider than usual. Loudness is somewhat higher than usual.
+p095,sentences_01_whisper,style,whisper,Pitch range is somewhat wider than usual. Loudness is clearly lower than usual. Speaking rate is somewhat faster than usual.
+p095,sentences_02_fast,style,fast,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is much higher than usual.
+p095,sentences_02_highpitch,style,highpitch,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p095,sentences_02_loud,style,loud,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p095,sentences_02_lowpitch,style,lowpitch,Pitch range is clearly wider than usual. Timbre change is somewhat faster than usual. Loudness is somewhat higher than usual.
+p095,sentences_02_slow,style,slow,Pitch range is somewhat wider than usual. Speaking rate is somewhat slower than usual.
+p095,sentences_02_whisper,style,whisper,Pitch range is clearly wider than usual. Loudness is clearly lower than usual. Pitch is somewhat lower than usual.
+p020,emo_adoration_sentences,emotion,adoration,Pauses are clearly longer than usual. Pitch range is somewhat wider than usual. Speaking rate is clearly slower than usual.
+p020,emo_amazement_sentences,emotion,amazement,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Brightness is much higher than usual.
+p020,emo_amusement_sentences,emotion,amusement,Pauses are clearly longer than usual. Pitch is somewhat higher than usual. Timbre change is somewhat faster than usual.
+p020,emo_anger_sentences,emotion,anger,Loudness range is clearly wider than usual. Pauses are somewhat longer than usual. Pitch is clearly higher than usual.
+p020,emo_confusion_sentences,emotion,confusion,Pitch is much higher than usual. Loudness range is clearly wider than usual. Pitch range is much wider than usual.
+p020,emo_contentment_sentences,emotion,contentment,Pauses are much longer than usual. Pitch range is clearly wider than usual. Speaking rate is clearly slower than usual.
+p020,emo_cuteness_sentences,emotion,cuteness,Pitch range is much wider than usual. Pitch is much higher than usual. Voice clarity is somewhat higher than usual.
+p020,emo_desire_sentences,emotion,desire,Brightness is somewhat higher than usual. Voice clarity is somewhat lower than usual.
+p020,emo_disappointment_sentences,emotion,disappointment,Loudness range is somewhat wider than usual. Brightness is clearly higher than usual. Loudness is somewhat higher than usual.
+p020,emo_disgust_sentences,emotion,disgust,Pitch range is much wider than usual. Pitch movement is somewhat faster than usual. Timbre change is somewhat faster than usual.
+p020,emo_distress_sentences,emotion,distress,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Speaking rate is somewhat slower than usual.
+p020,emo_embarassment_sentences,emotion,embarassment,Pauses are somewhat longer than usual. Pitch is somewhat lower than usual. Speaking rate is clearly slower than usual.
+p020,emo_extasy_sentences,emotion,extasy,Pauses are clearly longer than usual. Pitch range is clearly wider than usual. Speaking rate is somewhat slower than usual.
+p020,emo_fear_sentences,emotion,fear,Pauses are somewhat longer than usual. Vowel resonance is clearly higher than usual. Brightness is somewhat lower than usual.
+p020,emo_guilt_sentences,emotion,guilt,Pitch movement is clearly faster than usual. Pitch is somewhat lower than usual. Speaking rate is somewhat slower than usual.
+p020,emo_interest_sentences,emotion,interest,Pauses are clearly longer than usual. Pitch range is much wider than usual. Vowel resonance is somewhat higher than usual.
+p020,emo_neutral_sentences,emotion,neutral,Pauses are somewhat longer than usual. Pitch movement is somewhat faster than usual. Voice clarity is somewhat lower than usual.
+p020,emo_pain_sentences,emotion,pain,Loudness is somewhat higher than usual. Timbre change is somewhat faster than usual. Loudness range is somewhat wider than usual.
+p020,emo_pride_sentences,emotion,pride,Loudness range is somewhat wider than usual. Pitch is clearly higher than usual. Loudness is somewhat higher than usual.
+p020,emo_realization_sentences,emotion,realization,Pitch movement is somewhat faster than usual. Speaking rate is somewhat slower than usual.
+p020,emo_relief_sentences,emotion,relief,Pauses are clearly longer than usual. Voice clarity is somewhat lower than usual. Speaking rate is somewhat slower than usual.
+p020,emo_sadness_sentences,emotion,sadness,Pauses are somewhat longer than usual. Speaking rate is somewhat slower than usual. Pitch is somewhat lower than usual.
+p020,emo_serenity_sentences,emotion,serenity,Pauses are somewhat longer than usual. Pitch range is somewhat wider than usual. Brightness is somewhat higher than usual.
+p033,emo_adoration_sentences,emotion,adoration,Pitch is clearly higher than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p033,emo_amazement_sentences,emotion,amazement,Pitch is much higher than usual. Loudness is clearly higher than usual. Pitch range is clearly wider than usual.
+p033,emo_amusement_sentences,emotion,amusement,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Vowel resonance is clearly higher than usual.
+p033,emo_anger_sentences,emotion,anger,Loudness is much higher than usual. Loudness range is much wider than usual. Pitch is clearly higher than usual.
+p033,emo_confusion_sentences,emotion,confusion,Pitch is clearly higher than usual. Pitch range is much wider than usual. Loudness range is clearly wider than usual.
+p033,emo_contentment_sentences,emotion,contentment,Pitch range is clearly wider than usual. Pitch is somewhat higher than usual. Vowel resonance is somewhat higher than usual.
+p033,emo_cuteness_sentences,emotion,cuteness,Pitch is much higher than usual. Pitch movement is somewhat faster than usual. Pitch range is clearly wider than usual.
+p033,emo_desire_sentences,emotion,desire,Loudness range is somewhat wider than usual. Brightness is somewhat higher than usual. Pitch range is somewhat wider than usual.
+p033,emo_disappointment_sentences,emotion,disappointment,Pitch movement is clearly faster than usual. Pitch is somewhat higher than usual.
+p033,emo_disgust_sentences,emotion,disgust,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p033,emo_distress_sentences,emotion,distress,Loudness is much higher than usual. Pitch is clearly higher than usual. Loudness range is much wider than usual.
+p033,emo_embarassment_sentences,emotion,embarassment,Speaking rate is clearly faster than usual. Brightness is clearly higher than usual. Loudness is clearly higher than usual.
+p033,emo_extasy_sentences,emotion,extasy,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is clearly wider than usual.
+p033,emo_fear_sentences,emotion,fear,Pitch is much higher than usual. Pitch range is clearly wider than usual. Timbre change is clearly faster than usual.
+p033,emo_guilt_sentences,emotion,guilt,Pitch range is much wider than usual. Loudness is somewhat higher than usual. Timbre change is somewhat faster than usual.
+p033,emo_interest_sentences,emotion,interest,Pitch range is much wider than usual. Voice clarity is clearly lower than usual. Brightness is somewhat lower than usual.
+p033,emo_neutral_sentences,emotion,neutral,Voice clarity is somewhat higher than usual. Other features stay close to usual.
+p033,emo_pain_sentences,emotion,pain,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p033,emo_pride_sentences,emotion,pride,Pitch range is somewhat wider than usual. Loudness is somewhat higher than usual. Brightness is somewhat higher than usual.
+p033,emo_realization_sentences,emotion,realization,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Vowel resonance is somewhat lower than usual.
+p033,emo_relief_sentences,emotion,relief,Loudness is somewhat higher than usual. Voice clarity is clearly lower than usual. Timbre change is somewhat faster than usual.
+p033,emo_sadness_sentences,emotion,sadness,Pitch range is clearly wider than usual. Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual.
+p033,emo_serenity_sentences,emotion,serenity,Pitch movement is somewhat slower than usual. Pitch range is somewhat narrower than usual. Voice clarity is somewhat higher than usual.
+p045,emo_adoration_sentences,emotion,adoration,Loudness is somewhat lower than usual. Loudness range is somewhat narrower than usual. Timbre change is somewhat slower than usual.
+p045,emo_amazement_sentences,emotion,amazement,Pauses are clearly longer than usual. Speaking rate is clearly slower than usual. Loudness is somewhat lower than usual.
+p045,emo_amusement_sentences,emotion,amusement,Pauses are clearly longer than usual. Loudness is somewhat lower than usual. Brightness is somewhat higher than usual.
+p045,emo_anger_sentences,emotion,anger,Loudness range is much wider than usual. Loudness is clearly higher than usual. Timbre change is much faster than usual.
+p045,emo_confusion_sentences,emotion,confusion,Pauses are much longer than usual. Pitch range is much wider than usual. Speaking rate is clearly slower than usual.
+p045,emo_contentment_sentences,emotion,contentment,Pauses are much longer than usual. Loudness is clearly lower than usual. Speaking rate is somewhat slower than usual.
+p045,emo_cuteness_sentences,emotion,cuteness,Loudness range is clearly wider than usual. Pitch is clearly higher than usual. Timbre change is much faster than usual.
+p045,emo_desire_sentences,emotion,desire,Pauses are somewhat longer than usual. Vowel resonance is clearly higher than usual. Pitch movement is somewhat faster than usual.
+p045,emo_disappointment_sentences,emotion,disappointment,Pauses are clearly longer than usual. Loudness is clearly lower than usual. Loudness range is clearly narrower than usual.
+p045,emo_disgust_sentences,emotion,disgust,Timbre change is somewhat faster than usual. Vowel resonance is clearly higher than usual. Voice clarity is somewhat lower than usual.
+p045,emo_distress_sentences,emotion,distress,Loudness range is much wider than usual. Loudness is clearly higher than usual. Pitch is clearly higher than usual.
+p045,emo_embarassment_sentences,emotion,embarassment,Loudness is somewhat higher than usual. Pitch is somewhat higher than usual. Timbre change is clearly faster than usual.
+p045,emo_extasy_sentences,emotion,extasy,Loudness range is much wider than usual. Timbre change is much faster than usual. Pitch is clearly higher than usual.
+p045,emo_fear_sentences,emotion,fear,Pauses are somewhat longer than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p045,emo_guilt_sentences,emotion,guilt,Pauses are clearly longer than usual. Loudness is clearly lower than usual. Loudness range is clearly narrower than usual.
+p045,emo_interest_sentences,emotion,interest,Pauses are much longer than usual. Loudness is much lower than usual. Loudness range is much narrower than usual.
+p045,emo_neutral_sentences,emotion,neutral,Loudness is much lower than usual. Loudness range is much narrower than usual. Pauses are clearly longer than usual.
+p045,emo_pain_sentences,emotion,pain,Pauses are somewhat longer than usual. Pitch movement is clearly faster than usual. Speaking rate is somewhat slower than usual.
+p045,emo_pride_sentences,emotion,pride,Loudness is somewhat lower than usual. Pitch range is somewhat narrower than usual. Vowel resonance is somewhat higher than usual.
+p045,emo_realization_sentences,emotion,realization,Loudness is somewhat lower than usual. Pitch range is somewhat wider than usual.
+p045,emo_relief_sentences,emotion,relief,Loudness is somewhat lower than usual. Pitch range is somewhat narrower than usual. Speaking rate is somewhat slower than usual.
+p045,emo_sadness_sentences,emotion,sadness,Loudness is clearly lower than usual. Pauses are somewhat longer than usual. Loudness range is clearly narrower than usual.
+p045,emo_serenity_sentences,emotion,serenity,Loudness is much lower than usual. Pauses are clearly longer than usual. Loudness range is much narrower than usual.
+p055,emo_adoration_sentences,emotion,adoration,Pitch range is much wider than usual. Pitch is clearly higher than usual. Vowel resonance is somewhat higher than usual.
+p055,emo_amazement_sentences,emotion,amazement,Pitch is much higher than usual. Pitch range is much wider than usual. Timbre change is clearly faster than usual.
+p055,emo_amusement_sentences,emotion,amusement,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Brightness is somewhat higher than usual.
+p055,emo_anger_sentences,emotion,anger,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Loudness is somewhat higher than usual.
+p055,emo_confusion_sentences,emotion,confusion,Speaking rate is clearly slower than usual. Pitch range is much wider than usual. Pitch is clearly higher than usual.
+p055,emo_contentment_sentences,emotion,contentment,Pitch range is clearly wider than usual. Vowel resonance is clearly higher than usual. Speaking rate is somewhat slower than usual.
+p055,emo_cuteness_sentences,emotion,cuteness,Pitch range is much wider than usual. Pitch is clearly higher than usual. Timbre change is somewhat faster than usual.
+p055,emo_desire_sentences,emotion,desire,Speaking rate is clearly slower than usual. Vowel resonance is somewhat higher than usual. Brightness is somewhat higher than usual.
+p055,emo_disappointment_sentences,emotion,disappointment,Vowel resonance is somewhat higher than usual. Other features stay close to usual.
+p055,emo_disgust_sentences,emotion,disgust,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Brightness is clearly higher than usual.
+p055,emo_distress_sentences,emotion,distress,Pitch is clearly higher than usual. Loudness is somewhat higher than usual. Speaking rate is somewhat faster than usual.
+p055,emo_embarassment_sentences,emotion,embarassment,Speaking rate is somewhat faster than usual. Pitch range is somewhat wider than usual. Pitch is somewhat higher than usual.
+p055,emo_extasy_sentences,emotion,extasy,Pitch is much higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p055,emo_fear_sentences,emotion,fear,Vowel resonance is much higher than usual. Pitch is somewhat higher than usual.
+p055,emo_guilt_sentences,emotion,guilt,Voice clarity is somewhat lower than usual. Other features stay close to usual.
+p055,emo_interest_sentences,emotion,interest,Pitch is much higher than usual. Pitch range is much wider than usual. Voice clarity is much higher than usual.
+p055,emo_neutral_sentences,emotion,neutral,The voice stays close to usual. No feature stands out.
+p055,emo_pain_sentences,emotion,pain,Pitch range is clearly wider than usual. Vowel resonance is clearly higher than usual. Pitch is somewhat higher than usual.
+p055,emo_pride_sentences,emotion,pride,Pitch range is clearly wider than usual. Speaking rate is somewhat slower than usual. Loudness is somewhat higher than usual.
+p055,emo_realization_sentences,emotion,realization,Pitch range is somewhat wider than usual. Timbre change is somewhat faster than usual. Pitch is somewhat higher than usual.
+p055,emo_relief_sentences,emotion,relief,Brightness is clearly higher than usual. Speaking rate is somewhat slower than usual.
+p055,emo_sadness_sentences,emotion,sadness,Pitch is somewhat lower than usual. Pauses are somewhat longer than usual. Pitch range is somewhat narrower than usual.
+p055,emo_serenity_sentences,emotion,serenity,Voice clarity is somewhat higher than usual. Pauses are somewhat longer than usual. Speaking rate is somewhat slower than usual.
+p057,emo_adoration_sentences,emotion,adoration,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Brightness is clearly higher than usual.
+p057,emo_amazement_sentences,emotion,amazement,Pitch is clearly higher than usual. Voice clarity is somewhat higher than usual. Loudness range is clearly wider than usual.
+p057,emo_amusement_sentences,emotion,amusement,Pitch range is much wider than usual. Pitch is clearly higher than usual. Loudness range is somewhat wider than usual.
+p057,emo_anger_sentences,emotion,anger,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is clearly higher than usual.
+p057,emo_confusion_sentences,emotion,confusion,Pitch range is much wider than usual. Pitch is clearly higher than usual. Speaking rate is somewhat slower than usual.
+p057,emo_contentment_sentences,emotion,contentment,Pitch is clearly higher than usual. Pitch range is much wider than usual. Voice clarity is somewhat higher than usual.
+p057,emo_cuteness_sentences,emotion,cuteness,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Brightness is clearly higher than usual.
+p057,emo_desire_sentences,emotion,desire,Pitch range is clearly wider than usual. Brightness is somewhat higher than usual.
+p057,emo_disappointment_sentences,emotion,disappointment,Pitch range is somewhat wider than usual. Speaking rate is somewhat slower than usual. Pauses are somewhat longer than usual.
+p057,emo_disgust_sentences,emotion,disgust,Voice clarity is clearly lower than usual. Brightness is clearly higher than usual. Pitch range is somewhat wider than usual.
+p057,emo_distress_sentences,emotion,distress,Loudness is somewhat higher than usual. Pitch is somewhat higher than usual. Pitch range is somewhat wider than usual.
+p057,emo_embarassment_sentences,emotion,embarassment,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Speaking rate is somewhat faster than usual.
+p057,emo_extasy_sentences,emotion,extasy,Pitch is much higher than usual. Loudness range is clearly wider than usual. Loudness is clearly higher than usual.
+p057,emo_fear_sentences,emotion,fear,Pitch is clearly higher than usual. Loudness range is clearly wider than usual. Loudness is clearly higher than usual.
+p057,emo_guilt_sentences,emotion,guilt,Pauses are clearly longer than usual. Pitch range is somewhat wider than usual. Pitch movement is somewhat slower than usual.
+p057,emo_interest_sentences,emotion,interest,Pitch range is much wider than usual. Pitch is clearly higher than usual. Loudness is somewhat lower than usual.
+p057,emo_neutral_sentences,emotion,neutral,Pitch range is somewhat narrower than usual. Loudness range is somewhat narrower than usual. Pitch is somewhat lower than usual.
+p057,emo_pain_sentences,emotion,pain,Brightness is somewhat higher than usual. Voice clarity is somewhat lower than usual. Pitch range is somewhat wider than usual.
+p057,emo_pride_sentences,emotion,pride,Pitch is clearly higher than usual. Loudness is clearly higher than usual. Loudness range is clearly wider than usual.
+p057,emo_realization_sentences,emotion,realization,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Brightness is somewhat higher than usual.
+p057,emo_relief_sentences,emotion,relief,Loudness range is somewhat wider than usual. Speaking rate is somewhat slower than usual. Brightness is somewhat higher than usual.
+p057,emo_sadness_sentences,emotion,sadness,Pitch range is clearly wider than usual. Brightness is somewhat higher than usual.
+p057,emo_serenity_sentences,emotion,serenity,Pitch range is clearly wider than usual. Vowel resonance is somewhat lower than usual. Loudness range is somewhat narrower than usual.
+p063,emo_adoration_sentences,emotion,adoration,Pitch range is much wider than usual. Pitch is somewhat higher than usual. Brightness is somewhat higher than usual.
+p063,emo_amazement_sentences,emotion,amazement,Pitch range is clearly wider than usual. Voice clarity is clearly lower than usual. Loudness range is somewhat wider than usual.
+p063,emo_amusement_sentences,emotion,amusement,Brightness is somewhat higher than usual. Pitch is clearly higher than usual. Pitch range is clearly wider than usual.
+p063,emo_anger_sentences,emotion,anger,Brightness is clearly higher than usual. Loudness range is clearly wider than usual. Loudness is clearly higher than usual.
+p063,emo_confusion_sentences,emotion,confusion,Pitch range is much wider than usual. Pitch is clearly higher than usual. Vowel resonance is much higher than usual.
+p063,emo_contentment_sentences,emotion,contentment,Pitch range is much wider than usual. Other features stay close to usual.
+p063,emo_cuteness_sentences,emotion,cuteness,Pitch range is much wider than usual. Voice clarity is much lower than usual. Brightness is somewhat higher than usual.
+p063,emo_desire_sentences,emotion,desire,Pitch is clearly lower than usual. Brightness is somewhat lower than usual. Voice clarity is somewhat lower than usual.
+p063,emo_disappointment_sentences,emotion,disappointment,Pitch range is clearly wider than usual. Pitch is clearly lower than usual. Loudness is clearly lower than usual.
+p063,emo_disgust_sentences,emotion,disgust,Vowel resonance is somewhat higher than usual. Voice clarity is somewhat lower than usual.
+p063,emo_distress_sentences,emotion,distress,Brightness is clearly higher than usual. Voice clarity is much lower than usual. Loudness range is somewhat wider than usual.
+p063,emo_embarassment_sentences,emotion,embarassment,Loudness range is clearly narrower than usual. Pitch range is clearly wider than usual. Pitch is somewhat lower than usual.
+p063,emo_extasy_sentences,emotion,extasy,Loudness range is somewhat wider than usual. Brightness is somewhat higher than usual. Loudness is somewhat higher than usual.
+p063,emo_fear_sentences,emotion,fear,Pitch range is much wider than usual. Vowel resonance is much higher than usual. Loudness range is somewhat narrower than usual.
+p063,emo_guilt_sentences,emotion,guilt,Pitch range is much wider than usual. Pitch is clearly lower than usual. Loudness range is clearly narrower than usual.
+p063,emo_interest_sentences,emotion,interest,Pitch is much higher than usual. Pitch range is much wider than usual. Vowel resonance is much higher than usual.
+p063,emo_neutral_sentences,emotion,neutral,Brightness is somewhat lower than usual. Pitch range is somewhat wider than usual. Voice clarity is somewhat higher than usual.
+p063,emo_pain_sentences,emotion,pain,Brightness is somewhat higher than usual. Loudness range is somewhat narrower than usual. Pitch movement is somewhat faster than usual.
+p063,emo_pride_sentences,emotion,pride,Pitch range is much wider than usual. Pitch is somewhat higher than usual. Timbre change is somewhat faster than usual.
+p063,emo_realization_sentences,emotion,realization,Pitch range is clearly wider than usual. Voice clarity is clearly lower than usual. Brightness is somewhat higher than usual.
+p063,emo_relief_sentences,emotion,relief,Pitch is clearly lower than usual. Pauses are somewhat longer than usual. Voice clarity is clearly lower than usual.
+p063,emo_sadness_sentences,emotion,sadness,Pitch is much lower than usual. Pitch range is much wider than usual. Loudness is clearly lower than usual.
+p063,emo_serenity_sentences,emotion,serenity,Brightness is much lower than usual. Loudness is clearly lower than usual. Loudness range is clearly narrower than usual.
+p064,emo_adoration_sentences,emotion,adoration,Pitch range is somewhat wider than usual. Brightness is somewhat higher than usual. Speaking rate is somewhat slower than usual.
+p064,emo_amazement_sentences,emotion,amazement,Pauses are clearly longer than usual. Pitch is somewhat higher than usual. Speaking rate is clearly slower than usual.
+p064,emo_amusement_sentences,emotion,amusement,Loudness range is somewhat wider than usual. Pitch range is clearly wider than usual. Pitch movement is somewhat faster than usual.
+p064,emo_anger_sentences,emotion,anger,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Brightness is somewhat higher than usual.
+p064,emo_confusion_sentences,emotion,confusion,Pitch range is much wider than usual. Pitch is clearly higher than usual. Vowel resonance is somewhat higher than usual.
+p064,emo_contentment_sentences,emotion,contentment,Pitch range is clearly wider than usual. Vowel resonance is somewhat higher than usual. Pitch movement is somewhat slower than usual.
+p064,emo_cuteness_sentences,emotion,cuteness,Pitch is much higher than usual. Vowel resonance is clearly higher than usual. Voice clarity is much higher than usual.
+p064,emo_desire_sentences,emotion,desire,Pitch range is clearly wider than usual. Other features stay close to usual.
+p064,emo_disappointment_sentences,emotion,disappointment,Vowel resonance is somewhat higher than usual. Other features stay close to usual.
+p064,emo_disgust_sentences,emotion,disgust,Vowel resonance is somewhat higher than usual. Pitch movement is somewhat slower than usual.
+p064,emo_distress_sentences,emotion,distress,Pitch is clearly higher than usual. Loudness is clearly higher than usual. Brightness is clearly higher than usual.
+p064,emo_embarassment_sentences,emotion,embarassment,Pitch is somewhat higher than usual. Loudness is somewhat higher than usual. Voice clarity is somewhat higher than usual.
+p064,emo_extasy_sentences,emotion,extasy,Pitch is clearly higher than usual. Loudness is somewhat higher than usual. Pitch movement is somewhat slower than usual.
+p064,emo_fear_sentences,emotion,fear,Pitch is much higher than usual. Voice clarity is much higher than usual. Vowel resonance is somewhat higher than usual.
+p064,emo_guilt_sentences,emotion,guilt,Loudness is clearly lower than usual. Pitch range is somewhat narrower than usual. Loudness range is somewhat narrower than usual.
+p064,emo_interest_sentences,emotion,interest,Pitch range is much wider than usual. Pitch is somewhat higher than usual. Vowel resonance is clearly higher than usual.
+p064,emo_neutral_sentences,emotion,neutral,The voice stays close to usual. No feature stands out.
+p064,emo_pain_sentences,emotion,pain,Pitch is somewhat higher than usual. Vowel resonance is somewhat higher than usual. Voice clarity is somewhat higher than usual.
+p064,emo_pride_sentences,emotion,pride,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Timbre change is somewhat faster than usual.
+p064,emo_realization_sentences,emotion,realization,The voice stays close to usual. No feature stands out.
+p064,emo_relief_sentences,emotion,relief,The voice stays close to usual. No feature stands out.
+p064,emo_sadness_sentences,emotion,sadness,Pitch range is somewhat narrower than usual. Speaking rate is somewhat slower than usual. Loudness is somewhat lower than usual.
+p064,emo_serenity_sentences,emotion,serenity,Pitch is somewhat lower than usual. Loudness range is somewhat narrower than usual. Brightness is somewhat lower than usual.
+p070,emo_adoration_sentences,emotion,adoration,Pitch range is much wider than usual. Pitch is clearly higher than usual. Vowel resonance is clearly higher than usual.
+p070,emo_amazement_sentences,emotion,amazement,Pitch is much higher than usual. Brightness is much higher than usual. Pitch range is clearly wider than usual.
+p070,emo_amusement_sentences,emotion,amusement,Pitch is much higher than usual. Pitch range is much wider than usual. Timbre change is clearly faster than usual.
+p070,emo_anger_sentences,emotion,anger,Timbre change is much faster than usual. Loudness range is clearly wider than usual. Loudness is much higher than usual.
+p070,emo_confusion_sentences,emotion,confusion,Pitch range is much wider than usual. Pitch is somewhat higher than usual. Pauses are much longer than usual.
+p070,emo_contentment_sentences,emotion,contentment,Pitch is clearly higher than usual. Pitch range is much wider than usual. Vowel resonance is clearly higher than usual.
+p070,emo_cuteness_sentences,emotion,cuteness,Pitch is much higher than usual. Pitch range is much wider than usual. Brightness is somewhat higher than usual.
+p070,emo_desire_sentences,emotion,desire,Pitch range is much wider than usual. Vowel resonance is clearly higher than usual. Voice clarity is somewhat lower than usual.
+p070,emo_disappointment_sentences,emotion,disappointment,Pauses are somewhat longer than usual. Loudness is somewhat lower than usual. Pitch is somewhat lower than usual.
+p070,emo_disgust_sentences,emotion,disgust,Brightness is clearly higher than usual. Pitch is clearly higher than usual. Loudness range is clearly wider than usual.
+p070,emo_distress_sentences,emotion,distress,Timbre change is clearly faster than usual. Loudness is clearly higher than usual. Pitch is clearly higher than usual.
+p070,emo_embarassment_sentences,emotion,embarassment,Timbre change is somewhat slower than usual. Other features stay close to usual.
+p070,emo_extasy_sentences,emotion,extasy,Pitch is much higher than usual. Brightness is clearly higher than usual. Loudness range is somewhat wider than usual.
+p070,emo_fear_sentences,emotion,fear,Pitch is clearly higher than usual. Brightness is clearly higher than usual. Vowel resonance is much higher than usual.
+p070,emo_guilt_sentences,emotion,guilt,Pitch range is much wider than usual. Pitch is clearly lower than usual. Loudness is clearly lower than usual.
+p070,emo_interest_sentences,emotion,interest,Pitch range is much wider than usual. Pitch is clearly higher than usual. Loudness range is somewhat narrower than usual.
+p070,emo_neutral_sentences,emotion,neutral,Voice clarity is clearly higher than usual. Brightness is somewhat lower than usual. Loudness is somewhat lower than usual.
+p070,emo_pain_sentences,emotion,pain,Voice clarity is much lower than usual. Brightness is clearly higher than usual. Timbre change is somewhat slower than usual.
+p070,emo_pride_sentences,emotion,pride,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Brightness is somewhat higher than usual.
+p070,emo_realization_sentences,emotion,realization,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Loudness range is somewhat wider than usual.
+p070,emo_relief_sentences,emotion,relief,Pitch is clearly lower than usual. Pitch range is clearly wider than usual. Vowel resonance is clearly lower than usual.
+p070,emo_sadness_sentences,emotion,sadness,Pitch is somewhat lower than usual. Loudness range is clearly narrower than usual. Pitch range is clearly wider than usual.
+p070,emo_serenity_sentences,emotion,serenity,Loudness is clearly lower than usual. Loudness range is clearly narrower than usual. Pauses are somewhat longer than usual.
+p091,emo_adoration_sentences,emotion,adoration,Pitch is clearly higher than usual. Pitch movement is clearly faster than usual. Loudness is clearly higher than usual.
+p091,emo_amazement_sentences,emotion,amazement,Pitch is much higher than usual. Loudness is much higher than usual. Timbre change is much faster than usual.
+p091,emo_amusement_sentences,emotion,amusement,Loudness range is much wider than usual. Pitch is much higher than usual. Loudness is much higher than usual.
+p091,emo_anger_sentences,emotion,anger,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is much higher than usual.
+p091,emo_confusion_sentences,emotion,confusion,Pitch is much higher than usual. Pitch range is much wider than usual. Loudness range is clearly wider than usual.
+p091,emo_contentment_sentences,emotion,contentment,Pitch is clearly higher than usual. Loudness range is clearly wider than usual. Pitch range is much wider than usual.
+p091,emo_cuteness_sentences,emotion,cuteness,Pitch range is much wider than usual. Pitch is clearly higher than usual. Voice clarity is clearly higher than usual.
+p091,emo_desire_sentences,emotion,desire,Brightness is somewhat higher than usual. Speaking rate is somewhat slower than usual. Loudness is somewhat higher than usual.
+p091,emo_disappointment_sentences,emotion,disappointment,Loudness range is clearly wider than usual. Pitch is clearly higher than usual. Loudness is clearly higher than usual.
+p091,emo_disgust_sentences,emotion,disgust,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p091,emo_distress_sentences,emotion,distress,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p091,emo_embarassment_sentences,emotion,embarassment,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is clearly higher than usual.
+p091,emo_extasy_sentences,emotion,extasy,Pitch is much higher than usual. Loudness range is much wider than usual. Loudness is much higher than usual.
+p091,emo_fear_sentences,emotion,fear,Pitch is clearly higher than usual. Loudness range is clearly wider than usual. Pitch range is clearly wider than usual.
+p091,emo_guilt_sentences,emotion,guilt,Pitch movement is clearly faster than usual. Pitch is clearly higher than usual. Pitch range is clearly wider than usual.
+p091,emo_interest_sentences,emotion,interest,Pitch is much higher than usual. Pitch range is much wider than usual. Pitch movement is somewhat faster than usual.
+p091,emo_neutral_sentences,emotion,neutral,Pitch is clearly higher than usual. Pitch range is clearly wider than usual. Pauses are somewhat longer than usual.
+p091,emo_pain_sentences,emotion,pain,Pitch is much higher than usual. Loudness is much higher than usual. Loudness range is much wider than usual.
+p091,emo_pride_sentences,emotion,pride,Loudness range is much wider than usual. Loudness is clearly higher than usual. Pauses are somewhat longer than usual.
+p091,emo_realization_sentences,emotion,realization,Pitch range is clearly wider than usual. Voice clarity is somewhat lower than usual. Pitch is somewhat higher than usual.
+p091,emo_relief_sentences,emotion,relief,Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual. Pitch range is somewhat wider than usual.
+p091,emo_sadness_sentences,emotion,sadness,Voice clarity is clearly higher than usual. Brightness is somewhat higher than usual. Speaking rate is somewhat slower than usual.
+p091,emo_serenity_sentences,emotion,serenity,Pitch is clearly higher than usual. Voice clarity is clearly higher than usual. Speaking rate is somewhat slower than usual.
+p095,emo_adoration_sentences,emotion,adoration,Brightness is somewhat higher than usual. Timbre change is somewhat faster than usual. Pitch range is somewhat wider than usual.
+p095,emo_amazement_sentences,emotion,amazement,Timbre change is much faster than usual. Pitch is much higher than usual. Loudness is much higher than usual.
+p095,emo_amusement_sentences,emotion,amusement,Loudness range is somewhat wider than usual. Pitch is clearly higher than usual. Pitch movement is clearly faster than usual.
+p095,emo_anger_sentences,emotion,anger,Loudness is much higher than usual. Loudness range is much wider than usual. Timbre change is much faster than usual.
+p095,emo_confusion_sentences,emotion,confusion,Timbre change is somewhat faster than usual. Speaking rate is clearly slower than usual. Loudness range is somewhat wider than usual.
+p095,emo_contentment_sentences,emotion,contentment,Pitch range is much wider than usual. Pitch is somewhat higher than usual. Loudness is somewhat lower than usual.
+p095,emo_cuteness_sentences,emotion,cuteness,Pitch range is clearly wider than usual. Pitch is clearly higher than usual. Pitch movement is clearly faster than usual.
+p095,emo_desire_sentences,emotion,desire,Vowel resonance is somewhat higher than usual. Voice clarity is somewhat lower than usual.
+p095,emo_disappointment_sentences,emotion,disappointment,Pitch movement is much faster than usual. Brightness is somewhat higher than usual. Vowel resonance is somewhat higher than usual.
+p095,emo_disgust_sentences,emotion,disgust,Loudness range is much wider than usual. Loudness is much higher than usual. Pitch is much higher than usual.
+p095,emo_distress_sentences,emotion,distress,Pitch is somewhat higher than usual. Loudness is somewhat higher than usual. Loudness range is somewhat wider than usual.
+p095,emo_embarassment_sentences,emotion,embarassment,Pitch range is somewhat wider than usual. Loudness is clearly lower than usual. Voice clarity is clearly lower than usual.
+p095,emo_extasy_sentences,emotion,extasy,Loudness range is clearly wider than usual. Loudness is clearly higher than usual. Pitch is clearly higher than usual.
+p095,emo_fear_sentences,emotion,fear,Speaking rate is clearly slower than usual. Vowel resonance is clearly higher than usual. Pitch range is somewhat wider than usual.
+p095,emo_guilt_sentences,emotion,guilt,Pitch is somewhat lower than usual. Brightness is clearly lower than usual. Loudness is somewhat lower than usual.
+p095,emo_interest_sentences,emotion,interest,Pitch range is clearly wider than usual. Vowel resonance is clearly higher than usual.
+p095,emo_neutral_sentences,emotion,neutral,Pitch range is clearly wider than usual. Speaking rate is somewhat slower than usual. Loudness is somewhat lower than usual.
+p095,emo_pain_sentences,emotion,pain,Loudness is much higher than usual. Pitch is much higher than usual. Loudness range is much wider than usual.
+p095,emo_pride_sentences,emotion,pride,Loudness is clearly higher than usual. Loudness range is clearly wider than usual. Pitch is somewhat higher than usual.
+p095,emo_realization_sentences,emotion,realization,Voice clarity is clearly lower than usual. Other features stay close to usual.
+p095,emo_relief_sentences,emotion,relief,Voice clarity is somewhat higher than usual. Other features stay close to usual.
+p095,emo_sadness_sentences,emotion,sadness,The voice stays close to usual. No feature stands out.
+p095,emo_serenity_sentences,emotion,serenity,Speaking rate is somewhat slower than usual. Voice clarity is clearly higher than usual. Pitch range is somewhat wider than usual.

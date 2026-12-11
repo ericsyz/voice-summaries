@@ -1,0 +1,7 @@
+system,tier,claims,faithfulness,wrong_direction,wrong_direction_pct,invented_feature,invented_feature_pct,exaggerated_wrong,exaggerated_wrong_pct,exaggerated_size_word_only,exaggerated_size_word_only_pct
+b1,emotion,645,100.0,0,0.0,0,0.0,0,0.0,0,0.0
+b1,style,1717,100.0,0,0.0,0,0.0,0,0.0,0,0.0
+b2,emotion,688,31.1,298,43.3,0,0.0,176,25.6,26,3.8
+b2,style,1794,30.9,883,49.2,0,0.0,356,19.8,46,2.6
+main,emotion,525,99.0,1,0.2,0,0.0,4,0.8,24,4.6
+main,style,1417,98.9,1,0.1,0,0.0,14,1.0,81,5.7

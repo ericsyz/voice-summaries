@@ -1,0 +1,5 @@
+system,clips,claims_per_clip,claims_top3_mean_z,claims_top3_anchor_z,claims_within_1sd,size_word_too_big,label_style,label_emotion,label_fast,label_highpitch,label_loud,label_lowpitch,label_slow,label_whisper,low_voicing_clips,low_voicing_unreliable_claims,timing_past_1sd,timing_included,rate_past_2sd,rate_2sd_included
+b1,830,2.85,88.5,72.2,4,0,50.3,5.7,42.0,53.0,81.0,47.0,32.0,47.0,50,100.0,631,40.6,117,48.7
+main,830,2.34,100.0,75.7,18,105,49.8,6.1,35.0,51.0,83.0,60.0,29.0,41.0,50,100.0,631,25.7,117,41.9
+main5,830,2.6,75.6,83.3,38,169,47.8,6.5,41.0,51.0,77.0,48.0,29.0,41.0,50,100.0,631,30.3,117,59.8
+main11,830,2.91,63.8,88.7,94,310,51.0,7.8,45.0,56.0,81.0,42.0,34.0,48.0,50,100.0,631,37.9,117,72.6

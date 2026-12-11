@@ -1,0 +1,7 @@
+a,b,tier,clips,a_minus_b,ci95_low,ci95_high
+main_train,b1_rules_train,style,1260,-3.5,-7.5,0.2
+main_train,b1_rules_train,emotion,483,0.2,-2.1,2.7
+main_train,main_rules_train,style,1260,-4.2,-8.7,0.1
+main_train,main_rules_train,emotion,483,0.4,-2.1,2.9
+b1_rules_train,main_rules_train,style,1260,-0.7,-4.0,2.5
+b1_rules_train,main_rules_train,emotion,483,0.2,-2.7,3.1

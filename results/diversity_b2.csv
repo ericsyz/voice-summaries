@@ -1,0 +1,32 @@
+tier,label,clips,distinct_text,distinct_content,top_content,top_content_share,shared_with_other_label
+emotion,adoration,10,10,9,pitch_level down | rate up | voice_quality down,20.0,100.0
+emotion,amazement,10,7,5,pitch_level up | rate down | voice_quality down,60.0,90.0
+emotion,amusement,10,8,6,pitch_level up | rate down | voice_quality down,40.0,100.0
+emotion,anger,10,8,6,pitch_level up | rate down | voice_quality down,40.0,90.0
+emotion,confusion,10,10,8,pitch_level down | rate down | voice_quality down,20.0,60.0
+emotion,contentment,10,9,7,pitch_level up | rate down | voice_quality down,30.0,80.0
+emotion,cuteness,10,10,9,pitch_level up | rate down | voice_quality down,20.0,80.0
+emotion,desire,10,9,7,pitch_level up | rate down | voice_quality down,30.0,100.0
+emotion,disappointment,10,9,7,pitch_level up | rate down | voice_quality down,40.0,90.0
+emotion,disgust,10,10,9,pitch_level up | rate down | voice_quality down,20.0,70.0
+emotion,distress,10,9,6,pitch_level up | rate down | voice_quality down,40.0,90.0
+emotion,embarassment,10,10,7,pauses down | pitch_level up | voice_quality down,20.0,90.0
+emotion,extasy,10,10,8,pitch_level up | rate down | voice_quality down,30.0,80.0
+emotion,fear,10,8,5,pitch_level up | rate up | voice_quality down,40.0,100.0
+emotion,guilt,10,8,4,pitch_level up | rate down | voice_quality down,50.0,80.0
+emotion,interest,10,10,7,pitch_level up | rate down | voice_quality down,30.0,90.0
+emotion,neutral,10,9,8,pitch_level up | rate down | voice_quality down,20.0,90.0
+emotion,pain,10,8,6,pitch_level up | rate down | voice_quality down,30.0,90.0
+emotion,pride,10,7,6,pitch_level up | rate down | voice_quality down,40.0,100.0
+emotion,realization,10,7,6,pitch_level down | rate up | voice_quality down,40.0,90.0
+emotion,relief,10,9,8,pitch_level up | rate down | voice_quality down,20.0,100.0
+emotion,sadness,10,8,6,pitch_level up | rate down | voice_quality down,50.0,100.0
+emotion,serenity,10,7,3,pitch_level up | rate down | voice_quality down,80.0,100.0
+emotion,ALL,230,102,43,,,
+style,fast,100,55,32,pitch_level up | rate down | voice_quality down,23.0,95.0
+style,highpitch,100,53,27,pitch_level up | rate down | voice_quality down,20.0,94.0
+style,loud,100,48,27,pitch_level up | rate down | voice_quality down,33.0,95.0
+style,lowpitch,100,51,27,pitch_level up | rate down | voice_quality down,24.0,97.0
+style,slow,100,54,26,pitch_level up | rate down | voice_quality down,32.0,97.0
+style,whisper,100,72,26,pitch_level up | rate up | voice_quality down,24.0,92.0
+style,ALL,600,206,64,,,

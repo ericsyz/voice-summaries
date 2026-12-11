@@ -1,0 +1,32 @@
+tier,label,clips,distinct_text,distinct_content,top_content,top_content_share,shared_with_other_label
+emotion,adoration,22,22,21,pitch_level up | pitch_range up | timbre up,9.1,54.5
+emotion,amazement,22,22,20,pitch_level up | rate down | voice_quality up,9.1,63.6
+emotion,amusement,22,22,16,pitch_level up | pitch_range up | voice_quality up,13.6,90.9
+emotion,anger,22,20,13,loudness_level up | loudness_variation up | pitch_level up,27.3,95.5
+emotion,confusion,22,22,15,pauses up | pitch_level up | pitch_range up,18.2,63.6
+emotion,contentment,22,22,21,formants up | pitch_level up | pitch_range up,9.1,68.2
+emotion,cuteness,22,21,17,pitch_level up | pitch_range up | voice_quality up,13.6,86.4
+emotion,desire,22,22,21,pitch_level down | pitch_range up | voice_quality down,9.1,45.5
+emotion,disappointment,22,22,21,loudness_level down | pitch_level down | pitch_range up,9.1,50.0
+emotion,disgust,22,22,16,loudness_level up | loudness_variation up | spectral_balance up,22.7,81.8
+emotion,distress,22,22,19,loudness_level up | loudness_variation up | spectral_balance up,9.1,72.7
+emotion,embarassment,22,22,21,loudness_level up | loudness_variation up | pitch_level up,9.1,72.7
+emotion,extasy,22,21,11,loudness_level up | loudness_variation up | pitch_level up,40.9,90.9
+emotion,fear,22,22,18,loudness_variation up | pitch_level up | spectral_balance up,13.6,77.3
+emotion,guilt,22,22,22,loudness_level down | pitch_level down | voice_quality down,4.5,59.1
+emotion,interest,22,22,12,pauses up | pitch_level up | pitch_range up,18.2,90.9
+emotion,neutral,22,22,22,,4.5,54.5
+emotion,pain,22,22,19,formants up | pitch_level up | spectral_balance up,9.1,63.6
+emotion,pride,22,22,17,loudness_level up | loudness_variation up | pitch_level up,18.2,68.2
+emotion,realization,22,22,20,pitch_level up | pitch_range up,9.1,81.8
+emotion,relief,22,21,20,pitch_level down | pitch_range up | voice_quality down,9.1,36.4
+emotion,sadness,22,22,20,loudness_level down | pitch_range up | spectral_balance down,9.1,59.1
+emotion,serenity,22,22,17,loudness_level down | loudness_variation down | pitch_level down,18.2,63.6
+emotion,ALL,506,461,224,,,
+style,fast,220,190,91,loudness_level up | loudness_variation up | pitch_level up,12.3,72.7
+style,highpitch,220,116,39,loudness_level up | loudness_variation up | pitch_level up,24.5,84.1
+style,loud,220,114,35,loudness_level up | loudness_variation up | pitch_level up,31.4,95.0
+style,lowpitch,220,197,110,pitch_level down | pitch_range up | voice_quality down,5.9,60.9
+style,slow,220,193,130,loudness_level down | loudness_variation down | pitch_level down,5.5,51.8
+style,whisper,220,146,50,pitch_level up | pitch_range up | voice_quality down,15.0,41.4
+style,ALL,1320,890,330,,,

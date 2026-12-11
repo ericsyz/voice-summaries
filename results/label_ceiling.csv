@@ -1,0 +1,3 @@
+input,train_clips,dev_clips,accuracy,loud,whisper,highpitch,lowpitch,fast,slow
+anchors_11,1260,600,70.7,75.0,75.0,55.0,55.0,76.0,88.0
+all_88,1260,600,70.0,64.0,75.0,44.0,66.0,82.0,89.0

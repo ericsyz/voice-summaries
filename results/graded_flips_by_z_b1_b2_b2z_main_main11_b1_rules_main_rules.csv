@@ -1,0 +1,8 @@
+system,wrong_direction,abs_z_<1,abs_z_1-2,abs_z_2-4,abs_z_>=4
+b1,0,0,0,0,0
+b2,1182,500,339,208,135
+b2z,335,173,86,66,10
+main,2,0,0,2,0
+main11,1,0,0,1,0
+b1_rules,0,0,0,0,0
+main_rules,7,1,2,2,2

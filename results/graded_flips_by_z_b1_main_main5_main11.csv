@@ -1,0 +1,5 @@
+system,wrong_direction,abs_z_<1,abs_z_1-2,abs_z_2-4,abs_z_>=4
+b1,0,0,0,0,0
+main,2,0,0,2,0
+main5,1,0,0,0,1
+main11,1,0,0,1,0

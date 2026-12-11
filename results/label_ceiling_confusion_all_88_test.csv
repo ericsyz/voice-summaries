@@ -1,0 +1,7 @@
+label,fast,highpitch,loud,lowpitch,slow,whisper
+fast,169,4,18,12,17,0
+highpitch,30,145,22,2,20,1
+loud,48,3,147,7,15,0
+lowpitch,27,0,19,115,58,1
+slow,6,0,1,18,191,4
+whisper,7,4,2,14,16,177

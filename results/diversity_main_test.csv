@@ -1,0 +1,32 @@
+tier,label,clips,distinct_text,distinct_content,top_content,top_content_share,shared_with_other_label
+emotion,adoration,22,21,19,pitch_level up | pitch_range up,13.6,72.7
+emotion,amazement,22,22,21,loudness_variation up | pitch_level up | pitch_range up,9.1,72.7
+emotion,amusement,22,22,14,pitch_level up | pitch_range up,27.3,100.0
+emotion,anger,22,21,13,loudness_level up | loudness_variation up | pitch_level up,27.3,100.0
+emotion,confusion,22,22,15,pauses up | pitch_level up | pitch_range up,18.2,68.2
+emotion,contentment,22,21,16,pitch_level up | pitch_range up,13.6,81.8
+emotion,cuteness,22,22,15,pitch_level up | pitch_range up,13.6,90.9
+emotion,desire,22,22,21,pitch_level down | voice_quality down,9.1,77.3
+emotion,disappointment,22,22,21,loudness_level down | pitch_level down | pitch_range up,9.1,50.0
+emotion,disgust,22,21,16,loudness_level up | loudness_variation up | spectral_balance up,22.7,86.4
+emotion,distress,22,22,17,pitch_level up | voice_quality up,13.6,86.4
+emotion,embarassment,22,22,21,loudness_level up | loudness_variation up | pitch_level up,9.1,72.7
+emotion,extasy,22,22,11,loudness_level up | loudness_variation up | pitch_level up,40.9,95.5
+emotion,fear,22,22,16,formants up | pitch_level up,13.6,90.9
+emotion,guilt,22,22,21,pitch_range up,9.1,68.2
+emotion,interest,22,21,11,pauses up | pitch_level up | pitch_range up,18.2,86.4
+emotion,neutral,22,22,19,pitch_dynamics down | spectral_balance down,13.6,72.7
+emotion,pain,22,22,18,pitch_level up | spectral_balance up,13.6,68.2
+emotion,pride,22,21,17,spectral_balance up,13.6,81.8
+emotion,realization,22,22,19,pitch_level up | pitch_range up,9.1,100.0
+emotion,relief,22,20,19,,13.6,72.7
+emotion,sadness,22,22,20,loudness_level down | loudness_variation down,9.1,72.7
+emotion,serenity,22,22,20,loudness_level down | loudness_variation down | pitch_level down,13.6,63.6
+emotion,ALL,506,433,177,,,
+style,fast,220,182,89,loudness_level up | loudness_variation up | pitch_level up,12.3,78.2
+style,highpitch,220,123,36,loudness_level up | loudness_variation up | pitch_level up,24.1,90.0
+style,loud,220,126,36,loudness_level up | loudness_variation up | pitch_level up,31.4,97.3
+style,lowpitch,220,192,94,pitch_level down | pitch_range up | voice_quality down,5.0,73.6
+style,slow,220,187,106,,6.8,69.1
+style,whisper,220,154,59,pitch_level up | pitch_range up | voice_quality down,14.5,32.3
+style,ALL,1320,871,262,,,

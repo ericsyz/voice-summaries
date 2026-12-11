@@ -1,0 +1,32 @@
+tier,label,clips,distinct_text,distinct_content,top_content,top_content_share,shared_with_other_label
+emotion,adoration,22,21,12,pitch_level up | rate down | voice_quality down,22.7,95.5
+emotion,amazement,22,18,12,pauses down | pitch_level up | voice_quality down,18.2,100.0
+emotion,amusement,22,18,9,pitch_level up | rate down | voice_quality down,31.8,100.0
+emotion,anger,22,17,10,pitch_level up | rate up | voice_quality down,27.3,100.0
+emotion,confusion,22,21,14,loudness_level down | pitch_level up | voice_quality down,13.6,95.5
+emotion,contentment,22,19,14,pauses down | pitch_level up | voice_quality down,22.7,90.9
+emotion,cuteness,22,20,13,pitch_level up | rate down | voice_quality down,22.7,100.0
+emotion,desire,22,18,11,pitch_level up | rate down | voice_quality down,36.4,95.5
+emotion,disappointment,22,20,12,pitch_level up | rate down | voice_quality down,27.3,95.5
+emotion,disgust,22,9,7,pitch_level up | rate down | voice_quality down,54.5,95.5
+emotion,distress,22,16,11,pitch_level up | rate down | voice_quality down,31.8,95.5
+emotion,embarassment,22,20,14,pauses down | pitch_dynamics up | voice_quality down,13.6,100.0
+emotion,extasy,22,19,12,pitch_level up | rate down | voice_quality down,36.4,90.9
+emotion,fear,22,16,11,pitch_level up | rate down | voice_quality down,27.3,100.0
+emotion,guilt,22,19,16,pitch_level up | rate down | voice_quality down,18.2,90.9
+emotion,interest,22,18,12,pitch_level up | rate down | voice_quality down,31.8,95.5
+emotion,neutral,22,20,12,pitch_level up | rate down | voice_quality down,22.7,90.9
+emotion,pain,22,16,11,pitch_level up | rate down | voice_quality down,36.4,90.9
+emotion,pride,22,18,13,pitch_level up | rate down | voice_quality down,31.8,95.5
+emotion,realization,22,18,9,pitch_level up | rate down | voice_quality down,31.8,100.0
+emotion,relief,22,15,9,pitch_level up | rate down | voice_quality down,36.4,95.5
+emotion,sadness,22,18,12,pitch_level up | rate down | voice_quality down,31.8,90.9
+emotion,serenity,22,19,15,pitch_level up | rate down | voice_quality down,18.2,90.9
+emotion,ALL,506,192,61,,,
+style,fast,220,91,39,pitch_level up | rate up | voice_quality down,25.5,99.1
+style,highpitch,220,91,47,pitch_level up | rate down | voice_quality down,25.0,94.5
+style,loud,220,88,38,pitch_level up | rate down | voice_quality down,30.0,99.5
+style,lowpitch,220,109,50,pitch_level up | rate down | voice_quality down,26.4,95.9
+style,slow,220,109,41,pitch_level up | rate down | voice_quality down,28.6,98.2
+style,whisper,220,145,46,pitch_level up | rate down | voice_quality down,14.5,95.5
+style,ALL,1320,370,91,,,

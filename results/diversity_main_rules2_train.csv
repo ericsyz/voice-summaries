@@ -1,0 +1,32 @@
+tier,label,clips,distinct_text,distinct_content,top_content,top_content_share,shared_with_other_label
+emotion,adoration,21,21,19,formants up | pitch_level up | voice_quality up,9.5,76.2
+emotion,amazement,21,21,18,pitch_level up | pitch_range up | rate down,9.5,85.7
+emotion,amusement,21,19,16,pitch_level up | pitch_range up | timbre up,19.0,85.7
+emotion,anger,21,20,14,loudness_level up | loudness_variation up | pitch_level up,19.0,81.0
+emotion,confusion,21,21,13,pauses up | pitch_level up | pitch_range up,23.8,71.4
+emotion,contentment,21,21,17,formants up | pitch_level up | pitch_range up,23.8,66.7
+emotion,cuteness,21,18,10,pitch_level up | pitch_range up | voice_quality up,33.3,100.0
+emotion,desire,21,21,20,formants up | pitch_range up | spectral_balance up,9.5,66.7
+emotion,disappointment,21,21,20,loudness_level down | pitch_range up | voice_quality down,9.5,57.1
+emotion,disgust,21,21,19,loudness_level up | loudness_variation up | timbre up,9.5,71.4
+emotion,distress,21,18,12,loudness_level up | loudness_variation up | timbre up,33.3,71.4
+emotion,embarassment,21,20,15,pitch_level up | pitch_range up | spectral_balance up,23.8,85.7
+emotion,extasy,21,21,15,loudness_level up | loudness_variation up | pitch_level up,23.8,81.0
+emotion,fear,21,19,18,formants up | pitch_level up,14.3,57.1
+emotion,guilt,21,21,19,spectral_balance down,9.5,42.9
+emotion,interest,21,19,13,pitch_level up | pitch_range up | voice_quality up,28.6,85.7
+emotion,neutral,21,21,19,loudness_level down | loudness_variation down | spectral_balance down,9.5,52.4
+emotion,pain,21,21,19,pitch_range up | voice_quality down,9.5,85.7
+emotion,pride,21,19,11,loudness_level up | loudness_variation up | timbre up,28.6,76.2
+emotion,realization,21,21,17,pitch_level up | pitch_range up,9.5,71.4
+emotion,relief,21,21,19,pitch_dynamics up | pitch_range up | voice_quality down,9.5,76.2
+emotion,sadness,21,21,19,loudness_level down | loudness_variation down | spectral_balance down,9.5,47.6
+emotion,serenity,21,21,19,loudness_level down | loudness_variation down | spectral_balance down,14.3,61.9
+emotion,ALL,483,427,208,,,
+style,fast,210,195,86,loudness_level up | rate up | spectral_balance up,8.1,63.8
+style,highpitch,210,79,27,loudness_level up | pitch_level up | voice_quality up,37.6,91.0
+style,loud,210,106,33,loudness_level up | loudness_variation up | pitch_level up,24.3,96.7
+style,lowpitch,210,193,97,formants up | pitch_level down | voice_quality down,6.2,57.1
+style,slow,210,202,123,loudness_level down | loudness_variation down | spectral_balance down,6.2,53.8
+style,whisper,210,132,40,formants up | loudness_level down | spectral_balance up,20.0,47.6
+style,ALL,1260,845,288,,,

@@ -1,0 +1,25 @@
+# Secrets: API keys come from the environment and must never be committed.
+.env
+.env.*
+*.key
+*secret*
+*credential*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Audio never belongs in the repo.
+*.wav
+*.flac
+*.zip
+
+# Slurm logs
+slurm-*.out
+slurm/logs/
+scratch/
+
+# Local scratch audio from slurm/extract.sbatch
+tmp_audio/

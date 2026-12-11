@@ -1,0 +1,4 @@
+rule,loud_expected_past_1sd,whisper_expected_past_1sd,highpitch_expected_past_1sd,lowpitch_expected_past_1sd,fast_expected_past_1sd,slow_expected_past_1sd,top3_slots_past_1sd
+signed_mean,96.2,94.8,98.6,61.0,47.6,7.6,74.8
+signed_median,97.6,95.7,98.6,62.4,34.3,9.0,71.8
+anchor,97.6,96.2,98.6,61.9,87.1,41.0,89.4

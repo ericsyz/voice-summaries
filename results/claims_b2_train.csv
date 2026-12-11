@@ -1,0 +1,150 @@
+speaker,clip,tier,label,family,direction,size,clause,anchor_z,correct,error
+p010,rainbow_05_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,2.99,True,
+p010,rainbow_05_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,0.85,False,wrong_direction
+p010,rainbow_05_loud,style,loud,rate,1,1,speaking rate is slightly faster than usual,0.15,False,exaggerated_size
+p015,rainbow_07_whisper,style,whisper,pitch_dynamics,-1,1,pitch movement is slightly slower than usual,-1.67,True,
+p015,rainbow_07_whisper,style,whisper,pauses,1,3,pauses are much longer than usual,85.29,True,
+p015,rainbow_07_whisper,style,whisper,voice_quality,-1,1,voice clarity is slightly lower than usual,7.68,False,wrong_direction
+p021,rainbow_03_lowpitch,style,lowpitch,pitch_level,1,1,pitch is slightly higher than usual,-1.18,False,wrong_direction
+p021,rainbow_03_lowpitch,style,lowpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.46,False,exaggerated_size
+p021,rainbow_03_lowpitch,style,lowpitch,rate,-1,1,speaking rate is slightly slower than usual,0.18,False,wrong_direction
+p021,rainbow_07_whisper,style,whisper,pitch_range,-1,2,pitch range is clearly narrower than usual,-0.17,False,exaggerated_size
+p021,rainbow_07_whisper,style,whisper,rate,-1,2,speaking rate is clearly slower than usual,1.83,False,wrong_direction
+p021,rainbow_07_whisper,style,whisper,voice_quality,-1,1,voice clarity is slightly lower than usual,-2.07,True,
+p084,rainbow_06_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,3.99,True,
+p084,rainbow_06_loud,style,loud,rate,1,1,speaking rate is slightly faster than usual,0.32,False,exaggerated_size
+p084,rainbow_06_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,1.65,False,wrong_direction
+p084,sentences_02_slow,style,slow,pitch_level,1,3,pitch is much higher than usual,5.32,True,
+p084,sentences_02_slow,style,slow,voice_quality,-1,3,voice clarity is much lower than usual,-2.88,True,exaggerated_size
+p084,sentences_02_slow,style,slow,rate,1,1,speaking rate is slightly faster than usual,-1.46,False,wrong_direction
+p075,rainbow_05_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,0.21,False,exaggerated_size
+p075,rainbow_05_fast,style,fast,loudness_level,-1,1,loudness is slightly lower than usual,2.45,False,wrong_direction
+p075,rainbow_05_fast,style,fast,voice_quality,-1,1,voice clarity is slightly lower than usual,0.15,False,wrong_direction
+p056,sentences_01_highpitch,style,highpitch,pitch_level,1,1,pitch is slightly higher than usual,13.42,True,
+p056,sentences_01_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,9.38,False,wrong_direction
+p056,sentences_01_highpitch,style,highpitch,pauses,-1,1,pauses are slightly shorter than usual,0.16,False,wrong_direction
+p105,sentences_01_slow,style,slow,pitch_level,-1,1,pitch is slightly lower than usual,-0.94,False,exaggerated_size
+p105,sentences_01_slow,style,slow,loudness_level,-1,1,loudness is slightly lower than usual,-0.77,False,exaggerated_size
+p105,sentences_01_slow,style,slow,rate,1,1,speaking rate is slightly faster than usual,-0.02,False,wrong_direction
+p065,rainbow_07_whisper,style,whisper,pitch_level,-1,2,pitch is clearly lower than usual,2.99,False,wrong_direction
+p065,rainbow_07_whisper,style,whisper,voice_quality,-1,2,voice clarity is clearly lower than usual,1.64,False,wrong_direction
+p065,rainbow_07_whisper,style,whisper,pauses,1,2,pauses are clearly longer than usual,12.43,True,
+p037,rainbow_04_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,4.81,True,
+p037,rainbow_04_loud,style,loud,voice_quality,-1,2,voice clarity is clearly lower than usual,1.72,False,wrong_direction
+p037,rainbow_04_loud,style,loud,loudness_level,-1,1,loudness is slightly lower than usual,12.65,False,wrong_direction
+p075,rainbow_04_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,0.19,False,exaggerated_size
+p075,rainbow_04_fast,style,fast,rate,1,1,speaking rate is slightly faster than usual,2.83,True,
+p075,rainbow_04_fast,style,fast,voice_quality,-1,1,voice clarity is slightly lower than usual,1.05,False,wrong_direction
+p054,rainbow_02_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,-2.23,False,wrong_direction
+p054,rainbow_02_loud,style,loud,rate,1,1,speaking rate is slightly faster than usual,1.95,True,
+p054,rainbow_02_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.82,False,exaggerated_size
+p037,sentences_02_slow,style,slow,pitch_level,-1,1,pitch is slightly lower than usual,-1.7,True,
+p037,sentences_02_slow,style,slow,rate,-1,1,speaking rate is slightly slower than usual,-1.31,True,
+p037,sentences_02_slow,style,slow,voice_quality,-1,1,voice clarity is slightly lower than usual,0.78,False,wrong_direction
+p107,rainbow_01_slow,style,slow,pitch_range,-1,2,pitch range is clearly narrower than usual,-0.44,False,exaggerated_size
+p107,rainbow_01_slow,style,slow,voice_quality,-1,2,voice clarity is clearly lower than usual,2.07,False,wrong_direction
+p107,rainbow_01_slow,style,slow,loudness_variation,1,1,loudness range is slightly wider than usual,0.04,False,exaggerated_size
+p001,rainbow_05_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,-1.16,False,wrong_direction
+p001,rainbow_05_fast,style,fast,rate,1,1,speaking rate is slightly faster than usual,2.64,True,
+p001,rainbow_05_fast,style,fast,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.89,False,exaggerated_size
+p105,rainbow_07_whisper,style,whisper,pitch_level,1,1,pitch is slightly higher than usual,1.73,True,
+p105,rainbow_07_whisper,style,whisper,voice_quality,-1,2,voice clarity is clearly lower than usual,-0.26,False,exaggerated_size
+p105,rainbow_07_whisper,style,whisper,rate,1,1,speaking rate is slightly faster than usual,1.29,True,
+p106,rainbow_02_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,2.33,True,
+p106,rainbow_02_fast,style,fast,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.65,False,exaggerated_size
+p106,rainbow_02_fast,style,fast,rate,-1,1,speaking rate is slightly slower than usual,1.89,False,wrong_direction
+p054,rainbow_02_slow,style,slow,pitch_level,1,1,pitch is slightly higher than usual,-3.87,False,wrong_direction
+p054,rainbow_02_slow,style,slow,loudness_level,-1,1,loudness is slightly lower than usual,-3.94,True,
+p054,rainbow_02_slow,style,slow,voice_quality,-1,3,voice clarity is much lower than usual,-0.98,False,exaggerated_size
+p105,rainbow_04_slow,style,slow,pitch_dynamics,1,1,pitch movement is slightly faster than usual,-0.42,False,wrong_direction
+p105,rainbow_04_slow,style,slow,rate,1,1,speaking rate is slightly faster than usual,0.87,False,exaggerated_size
+p105,rainbow_04_slow,style,slow,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.2,False,exaggerated_size
+p065,rainbow_08_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,2.63,True,
+p065,rainbow_08_loud,style,loud,loudness_level,-1,1,loudness is slightly lower than usual,6.37,False,wrong_direction
+p065,rainbow_08_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,2.36,False,wrong_direction
+p084,rainbow_01_highpitch,style,highpitch,pitch_level,1,1,pitch is slightly higher than usual,12.68,True,
+p084,rainbow_01_highpitch,style,highpitch,loudness_level,-1,1,loudness is slightly lower than usual,3.56,False,wrong_direction
+p084,rainbow_01_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,9.39,False,wrong_direction
+p032,rainbow_03_loud,style,loud,pitch_dynamics,1,3,pitch movement is much faster than usual,0.49,False,exaggerated_size
+p032,rainbow_03_loud,style,loud,loudness_level,1,1,loudness is slightly higher than usual,2.83,True,
+p032,rainbow_03_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,1.82,False,wrong_direction
+p106,rainbow_03_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,3.13,True,
+p106,rainbow_03_fast,style,fast,voice_quality,-1,2,voice clarity is clearly lower than usual,0.65,False,wrong_direction
+p106,rainbow_03_fast,style,fast,rate,1,1,speaking rate is slightly faster than usual,1.78,True,
+p037,sentences_01_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,4.11,True,
+p037,sentences_01_fast,style,fast,voice_quality,-1,2,voice clarity is clearly lower than usual,-1.17,True,exaggerated_size
+p037,sentences_01_fast,style,fast,loudness_level,-1,1,loudness is slightly lower than usual,6.88,False,wrong_direction
+p083,sentences_02_slow,style,slow,pitch_level,1,1,pitch is slightly higher than usual,-0.85,False,wrong_direction
+p083,sentences_02_slow,style,slow,voice_quality,-1,1,voice clarity is slightly lower than usual,-2.14,True,
+p083,sentences_02_slow,style,slow,rate,-1,1,speaking rate is slightly slower than usual,-0.68,False,exaggerated_size
+p022,sentences_02_highpitch,style,highpitch,pitch_level,1,1,pitch is slightly higher than usual,8.22,True,
+p022,sentences_02_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,6.66,False,wrong_direction
+p022,sentences_02_highpitch,style,highpitch,rate,-1,1,speaking rate is slightly slower than usual,-1.13,True,
+p105,rainbow_03_fast,style,fast,pitch_level,1,1,pitch is slightly higher than usual,-0.54,False,wrong_direction
+p105,rainbow_03_fast,style,fast,rate,1,1,speaking rate is slightly faster than usual,3.97,True,
+p105,rainbow_03_fast,style,fast,voice_quality,-1,1,voice clarity is slightly lower than usual,0.6,False,wrong_direction
+p088,rainbow_06_lowpitch,style,lowpitch,pitch_level,1,2,pitch is clearly higher than usual,-1.94,False,wrong_direction
+p088,rainbow_06_lowpitch,style,lowpitch,voice_quality,-1,2,voice clarity is clearly lower than usual,-1.94,True,exaggerated_size
+p088,rainbow_06_lowpitch,style,lowpitch,rate,1,1,speaking rate is slightly faster than usual,1.47,True,
+p015,rainbow_06_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,7.67,True,
+p015,rainbow_06_loud,style,loud,loudness_level,-1,2,loudness is clearly lower than usual,28.68,False,wrong_direction
+p015,rainbow_06_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,2.66,False,wrong_direction
+p107,rainbow_05_lowpitch,style,lowpitch,pitch_level,-1,2,pitch is clearly lower than usual,-1.32,True,exaggerated_size
+p107,rainbow_05_lowpitch,style,lowpitch,voice_quality,-1,3,voice clarity is much lower than usual,-2.01,True,exaggerated_size
+p107,rainbow_05_lowpitch,style,lowpitch,pauses,-1,1,pauses are slightly shorter than usual,-0.73,False,exaggerated_size
+p001,sentences_01_highpitch,style,highpitch,pitch_level,-1,1,pitch is slightly lower than usual,11.61,False,wrong_direction
+p001,sentences_01_highpitch,style,highpitch,rate,-1,1,speaking rate is slightly slower than usual,-0.66,False,exaggerated_size
+p001,sentences_01_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,8.05,False,wrong_direction
+p084,sentences_01_slow,style,slow,pitch_level,1,2,pitch is clearly higher than usual,-1.53,False,wrong_direction
+p084,sentences_01_slow,style,slow,rate,-1,2,speaking rate is clearly slower than usual,-2.37,True,
+p084,sentences_01_slow,style,slow,voice_quality,-1,2,voice clarity is clearly lower than usual,1.14,False,wrong_direction
+p021,rainbow_07_loud,style,loud,pitch_range,-1,1,pitch range is slightly narrower than usual,0.0,False,wrong_direction
+p021,rainbow_07_loud,style,loud,rate,-1,1,speaking rate is slightly slower than usual,0.97,False,wrong_direction
+p021,rainbow_07_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,0.35,False,wrong_direction
+p001,rainbow_07_highpitch,style,highpitch,pitch_range,-1,1,pitch range is slightly narrower than usual,0.07,False,wrong_direction
+p001,rainbow_07_highpitch,style,highpitch,rate,1,1,speaking rate is slightly faster than usual,1.84,True,
+p001,rainbow_07_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,8.96,False,wrong_direction
+p065,rainbow_01_loud,style,loud,pitch_level,1,1,pitch is slightly higher than usual,3.5,True,
+p065,rainbow_01_loud,style,loud,loudness_level,1,1,loudness is slightly higher than usual,9.55,True,
+p065,rainbow_01_loud,style,loud,voice_quality,-1,1,voice clarity is slightly lower than usual,3.03,False,wrong_direction
+p056,sentences_01_lowpitch,style,lowpitch,pitch_level,1,1,pitch is slightly higher than usual,-0.47,False,wrong_direction
+p056,sentences_01_lowpitch,style,lowpitch,voice_quality,-1,2,voice clarity is clearly lower than usual,0.18,False,wrong_direction
+p056,sentences_01_lowpitch,style,lowpitch,loudness_level,-1,1,loudness is slightly lower than usual,-0.08,False,exaggerated_size
+p001,rainbow_08_highpitch,style,highpitch,pitch_level,1,1,pitch is slightly higher than usual,10.43,True,
+p001,rainbow_08_highpitch,style,highpitch,rate,1,1,speaking rate is slightly faster than usual,1.03,True,
+p001,rainbow_08_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,10.14,False,wrong_direction
+p088,sentences_02_highpitch,style,highpitch,pitch_level,1,1,pitch is slightly higher than usual,14.78,True,
+p088,sentences_02_highpitch,style,highpitch,rate,-1,1,speaking rate is slightly slower than usual,0.47,False,wrong_direction
+p088,sentences_02_highpitch,style,highpitch,voice_quality,-1,1,voice clarity is slightly lower than usual,13.87,False,wrong_direction
+p056,sentences_02_slow,style,slow,pitch_level,1,1,pitch is slightly higher than usual,-0.13,False,wrong_direction
+p056,sentences_02_slow,style,slow,voice_quality,-1,2,voice clarity is clearly lower than usual,1.29,False,wrong_direction
+p056,sentences_02_slow,style,slow,rate,-1,1,speaking rate is slightly slower than usual,-1.14,True,
+p106,emo_sadness_sentences,emotion,sadness,pitch_level,-1,2,pitch is clearly lower than usual,-0.36,False,exaggerated_size
+p106,emo_sadness_sentences,emotion,sadness,loudness_level,-1,2,loudness is clearly lower than usual,0.13,False,wrong_direction
+p106,emo_sadness_sentences,emotion,sadness,voice_quality,-1,2,voice clarity is clearly lower than usual,0.84,False,wrong_direction
+p088,emo_neutral_sentences,emotion,neutral,pitch_level,1,2,pitch is clearly higher than usual,-1.21,False,wrong_direction
+p088,emo_neutral_sentences,emotion,neutral,loudness_level,-1,1,loudness is slightly lower than usual,-0.92,False,exaggerated_size
+p088,emo_neutral_sentences,emotion,neutral,voice_quality,-1,1,voice clarity is slightly lower than usual,-1.01,True,
+p073,emo_guilt_sentences,emotion,guilt,pitch_level,-1,1,pitch is slightly lower than usual,-1.56,True,
+p073,emo_guilt_sentences,emotion,guilt,voice_quality,-1,2,voice clarity is clearly lower than usual,-0.21,False,exaggerated_size
+p073,emo_guilt_sentences,emotion,guilt,pauses,-1,1,pauses are slightly shorter than usual,1.39,False,wrong_direction
+p006,emo_extasy_sentences,emotion,extasy,pitch_level,1,1,pitch is slightly higher than usual,5.53,True,
+p006,emo_extasy_sentences,emotion,extasy,rate,-1,1,speaking rate is slightly slower than usual,0.87,False,wrong_direction
+p006,emo_extasy_sentences,emotion,extasy,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.75,False,exaggerated_size
+p006,emo_realization_sentences,emotion,realization,pitch_level,1,1,pitch is slightly higher than usual,2.08,True,
+p006,emo_realization_sentences,emotion,realization,loudness_level,-1,1,loudness is slightly lower than usual,2.25,False,wrong_direction
+p006,emo_realization_sentences,emotion,realization,voice_quality,-1,3,voice clarity is much lower than usual,-1.0,False,exaggerated_size
+p105,emo_adoration_sentences,emotion,adoration,pitch_level,-1,2,pitch is clearly lower than usual,0.76,False,wrong_direction
+p105,emo_adoration_sentences,emotion,adoration,pitch_dynamics,1,1,pitch movement is slightly faster than usual,1.23,True,
+p105,emo_adoration_sentences,emotion,adoration,voice_quality,-1,1,voice clarity is slightly lower than usual,-0.57,False,exaggerated_size
+p088,emo_cuteness_sentences,emotion,cuteness,pitch_level,-1,1,pitch is slightly lower than usual,4.37,False,wrong_direction
+p088,emo_cuteness_sentences,emotion,cuteness,loudness_variation,1,2,loudness range is clearly wider than usual,-0.1,False,wrong_direction
+p088,emo_cuteness_sentences,emotion,cuteness,pauses,-1,1,pauses are slightly shorter than usual,-0.31,False,exaggerated_size
+p088,emo_adoration_sentences,emotion,adoration,pitch_level,1,1,pitch is slightly higher than usual,0.14,False,exaggerated_size
+p088,emo_adoration_sentences,emotion,adoration,rate,-1,1,speaking rate is slightly slower than usual,-0.3,False,exaggerated_size
+p088,emo_adoration_sentences,emotion,adoration,voice_quality,-1,1,voice clarity is slightly lower than usual,-1.51,True,
+p106,emo_relief_sentences,emotion,relief,pitch_level,1,1,pitch is slightly higher than usual,-1.11,False,wrong_direction
+p106,emo_relief_sentences,emotion,relief,voice_quality,-1,1,voice clarity is slightly lower than usual,-1.94,True,
+p106,emo_relief_sentences,emotion,relief,rate,-1,1,speaking rate is slightly slower than usual,-0.82,False,exaggerated_size
+p056,emo_confusion_sentences,emotion,confusion,pitch_level,1,1,pitch is slightly higher than usual,3.4,True,
+p056,emo_confusion_sentences,emotion,confusion,voice_quality,-1,2,voice clarity is clearly lower than usual,-1.68,True,exaggerated_size

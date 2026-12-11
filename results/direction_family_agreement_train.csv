@@ -1,0 +1,12 @@
+family,members,mean_sign_agreement,strongest_member_of_signed_mean,its_correlation,anchor,anchor_correlation
+formants,18,0.61,F2frequency_sma3nz_amean,0.81,F1frequency_sma3nz_amean,0.73
+loudness_level,5,0.92,loudness_sma3_amean,0.99,loudness_sma3_amean,0.99
+loudness_variation,6,0.87,loudness_sma3_meanRisingSlope,0.99,loudness_sma3_pctlrange0-2,0.97
+pauses,2,0.96,MeanUnvoicedSegmentLength,0.99,MeanUnvoicedSegmentLength,0.99
+pitch_dynamics,4,0.78,F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,0.8,F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,0.69
+pitch_level,4,0.95,F0semitoneFrom27.5Hz_sma3nz_amean,1.0,F0semitoneFrom27.5Hz_sma3nz_amean,1.0
+pitch_range,2,0.81,F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,0.96,F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,0.96
+rate,4,0.72,StddevVoicedSegmentLengthSec,0.88,loudnessPeaksPerSec,0.23
+spectral_balance,12,0.59,alphaRatioV_sma3nz_stddevNorm,0.74,alphaRatioV_sma3nz_amean,-0.06
+timbre,21,0.6,mfcc1V_sma3nz_stddevNorm,0.8,spectralFlux_sma3_amean,0.01
+voice_quality,10,0.6,logRelF0-H1-A3_sma3nz_stddevNorm,0.99,HNRdBACF_sma3nz_amean,0.03

@@ -1,0 +1,51 @@
+speaker,clip,tier,label,summary
+p010,rainbow_05_loud,style,loud,pitch is slightly higher than usual. voice clarity is slightly lower than usual. speaking rate is slightly faster than usual.
+p015,rainbow_07_whisper,style,whisper,pitch movement is slightly slower than usual. pauses are much longer than usual. voice clarity is slightly lower than usual.
+p021,rainbow_03_lowpitch,style,lowpitch,pitch is slightly higher than usual. voice clarity is slightly lower than usual. speaking rate is slightly slower than usual.
+p021,rainbow_07_whisper,style,whisper,pitch range is clearly narrower than usual. speaking rate is clearly slower than usual. voice clarity is slightly lower than usual.
+p084,rainbow_06_loud,style,loud,pitch is slightly higher than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p084,sentences_02_slow,style,slow,pitch is much higher than usual. voice clarity is much lower than usual. speaking rate is slightly faster than usual.
+p075,rainbow_05_fast,style,fast,pitch is slightly higher than usual. loudness is slightly lower than usual. voice clarity is slightly lower than usual.
+p056,sentences_01_highpitch,style,highpitch,pitch is slightly higher than usual. voice clarity is slightly lower than usual. pauses are slightly shorter than usual.
+p105,sentences_01_slow,style,slow,pitch is slightly lower than usual. loudness is slightly lower than usual. speaking rate is slightly faster than usual.
+p065,rainbow_07_whisper,style,whisper,pitch is clearly lower than usual. voice clarity is clearly lower than usual. pauses are clearly longer than usual.
+p037,rainbow_04_loud,style,loud,pitch is slightly higher than usual. voice clarity is clearly lower than usual. loudness is slightly lower than usual.
+p075,rainbow_04_fast,style,fast,pitch is slightly higher than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p054,rainbow_02_loud,style,loud,pitch is slightly higher than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p037,sentences_02_slow,style,slow,pitch is slightly lower than usual. speaking rate is slightly slower than usual. voice clarity is slightly lower than usual.
+p107,rainbow_01_slow,style,slow,pitch range is clearly narrower than usual. voice clarity is clearly lower than usual. loudness range is slightly wider than usual.
+p001,rainbow_05_fast,style,fast,pitch is slightly higher than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p105,rainbow_07_whisper,style,whisper,pitch is slightly higher than usual. voice clarity is clearly lower than usual. speaking rate is slightly faster than usual.
+p106,rainbow_02_fast,style,fast,pitch is slightly higher than usual. voice clarity is slightly lower than usual. speaking rate is slightly slower than usual.
+p054,rainbow_02_slow,style,slow,pitch is slightly higher than usual. loudness is slightly lower than usual. voice clarity is much lower than usual.
+p105,rainbow_04_slow,style,slow,Pitch movement is slightly faster than usual. Speaking rate is slightly faster than usual. Voice clarity is slightly lower than usual.
+p065,rainbow_08_loud,style,loud,pitch is slightly higher than usual. loudness is slightly lower than usual. voice clarity is slightly lower than usual.
+p084,rainbow_01_highpitch,style,highpitch,pitch is slightly higher than usual. loudness is slightly lower than usual. voice clarity is slightly lower than usual.
+p032,rainbow_03_loud,style,loud,pitch movement is much faster than usual. loudness is slightly higher than usual. voice clarity is slightly lower than usual.
+p106,rainbow_03_fast,style,fast,pitch is slightly higher than usual. voice clarity is clearly lower than usual. speaking rate is slightly faster than usual.
+p037,sentences_01_fast,style,fast,pitch is slightly higher than usual. voice clarity is clearly lower than usual. loudness is slightly lower than usual.
+p083,sentences_02_slow,style,slow,pitch is slightly higher than usual. voice clarity is slightly lower than usual. speaking rate is slightly slower than usual.
+p022,sentences_02_highpitch,style,highpitch,pitch is slightly higher than usual. voice clarity is slightly lower than usual. speaking rate is slightly slower than usual.
+p105,rainbow_03_fast,style,fast,pitch is slightly higher than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p088,rainbow_06_lowpitch,style,lowpitch,pitch is clearly higher than usual. voice clarity is clearly lower than usual. speaking rate is slightly faster than usual.
+p015,rainbow_06_loud,style,loud,pitch is slightly higher than usual. loudness is clearly lower than usual. voice clarity is slightly lower than usual.
+p107,rainbow_05_lowpitch,style,lowpitch,pitch is clearly lower than usual. voice clarity is much lower than usual. pauses are slightly shorter than usual.
+p001,sentences_01_highpitch,style,highpitch,pitch is slightly lower than usual. speaking rate is slightly slower than usual. voice clarity is slightly lower than usual.
+p084,sentences_01_slow,style,slow,pitch is clearly higher than usual. speaking rate is clearly slower than usual. voice clarity is clearly lower than usual.
+p021,rainbow_07_loud,style,loud,pitch range is slightly narrower than usual. speaking rate is slightly slower than usual. voice clarity is slightly lower than usual.
+p001,rainbow_07_highpitch,style,highpitch,pitch range is slightly narrower than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p065,rainbow_01_loud,style,loud,pitch is slightly higher than usual. loudness is slightly higher than usual. voice clarity is slightly lower than usual.
+p056,sentences_01_lowpitch,style,lowpitch,pitch is slightly higher than usual. voice clarity is clearly lower than usual. loudness is slightly lower than usual.
+p001,rainbow_08_highpitch,style,highpitch,pitch is slightly higher than usual. speaking rate is slightly faster than usual. voice clarity is slightly lower than usual.
+p088,sentences_02_highpitch,style,highpitch,pitch is slightly higher than usual. speaking rate is slightly slower than usual. voice clarity is slightly lower than usual.
+p056,sentences_02_slow,style,slow,pitch is slightly higher than usual. voice clarity is clearly lower than usual. speaking rate is slightly slower than usual.
+p106,emo_sadness_sentences,emotion,sadness,pitch is clearly lower than usual. loudness is clearly lower than usual. voice clarity is clearly lower than usual.
+p088,emo_neutral_sentences,emotion,neutral,pitch is clearly higher than usual. loudness is slightly lower than usual. voice clarity is slightly lower than usual.
+p073,emo_guilt_sentences,emotion,guilt,pitch is slightly lower than usual. voice clarity is clearly lower than usual. pauses are slightly shorter than usual.
+p006,emo_extasy_sentences,emotion,extasy,pitch is slightly higher than usual. speaking rate is slightly slower than usual. voice clarity is slightly lower than usual.
+p006,emo_realization_sentences,emotion,realization,pitch is slightly higher than usual. loudness is slightly lower than usual. voice clarity is much lower than usual.
+p105,emo_adoration_sentences,emotion,adoration,pitch is clearly lower than usual. pitch movement is slightly faster than usual. voice clarity is slightly lower than usual.
+p088,emo_cuteness_sentences,emotion,cuteness,pitch is slightly lower than usual. loudness range is clearly wider than usual. pauses are slightly shorter than usual.
+p088,emo_adoration_sentences,emotion,adoration,pitch is slightly higher than usual. speaking rate is slightly slower than usual. voice clarity is slightly lower than usual.
+p106,emo_relief_sentences,emotion,relief,pitch is slightly higher than usual. voice clarity is slightly lower than usual. speaking rate is slightly slower than usual.
+p056,emo_confusion_sentences,emotion,confusion,pitch is slightly higher than usual. voice clarity is clearly lower than usual. Other features stay close to usual.

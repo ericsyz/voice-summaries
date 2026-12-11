@@ -1,0 +1,5 @@
+opensmile==2.6.0
+pandas==2.3.3
+numpy==2.4.6
+openai==3.46.0
+scikit-learn==1.4.2

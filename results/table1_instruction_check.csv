@@ -1,0 +1,7 @@
+style,probe_feature,expected_sign,clips,mean_z,ci95_low,ci95_high,pct_right_direction,pct_beyond_1sd
+loud,loudness_sma3_amean,+,100,4.92,3.62,6.18,96.0,95.0
+whisper,loudness_sma3_amean,-,100,-3.11,-3.87,-2.32,99.0,89.0
+highpitch,F0semitoneFrom27.5Hz_sma3nz_amean,+,100,5.16,3.85,6.56,100.0,98.0
+lowpitch,F0semitoneFrom27.5Hz_sma3nz_amean,-,100,-1.56,-2.05,-1.09,95.0,67.0
+fast,loudnessPeaksPerSec,+,100,2.07,1.76,2.38,99.0,87.0
+slow,loudnessPeaksPerSec,-,100,-0.63,-1.07,-0.23,72.0,41.0
